@@ -13,6 +13,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [eBay shipping and profit worksheet](examples/ebay-shipping-profit-worksheet.xlsx) | Editable Excel exercise for comparing shipping charges, eBay fees and profit on a U.S. sale |
 | [U.S. marketplace fee thresholds](examples/us-marketplace-fee-thresholds.md) | Thirteen checked examples for pricing apparel and sneakers around fee thresholds |
 | [Etsy and eBay pricing exercises](examples/us-marketplace-pricing-exercises.csv) | Eight classroom scenarios for shipping charges, label costs and the order volume needed after a discount |
+| [January 2027 Amazon fulfillment fees](examples/us-amazon-fba-january-2027.csv) | Four U.S. products compared across three rate periods, with the change for 100 units |
 
 Download the files together. Both scripts use Python 3 and its standard library.
 
@@ -23,6 +24,10 @@ python3 reshape_fees.py
 ```
 
 The $25 scenario counts $2.08 in eBay fees and $1.88 in Sweetwater Gear Exchange fees for a cash payout. At $200, the same comparison yields $13.80 and $15.00. Both examples use the published category and account details in the table. [Compare using your own price and shipping](https://sellersfees.com/compare-selling-fees/?type=guitars)
+
+## Amazon fulfillment fees in January 2027
+
+The [four U.S. rate examples](examples/us-amazon-fba-january-2027.csv) compare the 2026 non-peak period from January 15 through October 14, the holiday period from October 15, 2026 through January 14, 2027, and the 2027 non-peak period from January 15 through October 14. Every change equals the difference between two base fees multiplied by 100 units. The figures exclude the fuel and logistics surcharge, referral fees, storage and other costs. Each row links to the applicable Amazon schedule. [SellersFees guide to Amazon fulfillment fees](https://sellersfees.com/amazon-fba-fees/)
 
 ## Read the amounts with their conditions
 
