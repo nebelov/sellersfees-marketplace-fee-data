@@ -1,0 +1,925 @@
+item,marketplace,category_or_plan,monthly_plan_excluded_usd,cash_out_fee_included,other_fees_not_counted,notes,source_url,rates_checked,price_usd,fees_counted_usd,fee_percent_of_price,remainder_after_counted_fees_usd
+Clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Clothing,TikTok Shop,Womenswear & Underwear: Women's Tops,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Clothing,TikTok Shop,Womenswear & Underwear: Women's Tops,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Clothing,TikTok Shop,Womenswear & Underwear: Women's Tops,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,25,2.98,11.92,22.02
+Clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,100,8.9,8.90,91.1
+Clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,200,16.8,8.40,183.2
+Clothing,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,25,3.35,13.40,21.65
+Clothing,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,100,9.98,9.98,90.02
+Clothing,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,200,25.47,12.73,174.53
+Clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.25,17.00,20.75
+Clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17,17.00,83
+Clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,34,17.00,166
+Clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.24,20.96,19.76
+Clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.99,17.99,82.01
+Clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,34.99,17.50,165.01
+Clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Kids' and baby clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Kids' and baby clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Kids' and baby clothing,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Kids' and baby clothing,TikTok Shop,Kids' Fashion: Girls' Clothes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Kids' and baby clothing,TikTok Shop,Kids' Fashion: Girls' Clothes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Kids' and baby clothing,TikTok Shop,Kids' Fashion: Girls' Clothes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Kids' and baby clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,25,2.98,11.92,22.02
+Kids' and baby clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,100,8.9,8.90,91.1
+Kids' and baby clothing,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,200,16.8,8.40,183.2
+Kids' and baby clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Kids' and baby clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Kids' and baby clothing,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Kids' and baby clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Kids' and baby clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Kids' and baby clothing,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Kids' and baby clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Kids' and baby clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Kids' and baby clothing,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Kids' and baby clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Kids' and baby clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Kids' and baby clothing,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Kids' and baby clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Kids' and baby clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Kids' and baby clothing,Walmart Marketplace,Apparel & Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Kids' and baby clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.25,17.00,20.75
+Kids' and baby clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17,17.00,83
+Kids' and baby clothing,Amazon (Professional plan),Clothing and Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,34,17.00,166
+Kids' and baby clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.24,20.96,19.76
+Kids' and baby clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.99,17.99,82.01
+Kids' and baby clothing,Amazon (Individual plan),Clothing and Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,34.99,17.50,165.01
+Kids' and baby clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Kids' and baby clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Kids' and baby clothing,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Sneakers and athletic shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Sneakers and athletic shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Sneakers and athletic shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Sneakers and athletic shoes,TikTok Shop,Shoes: Men's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Sneakers and athletic shoes,TikTok Shop,Shoes: Men's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Sneakers and athletic shoes,TikTok Shop,Shoes: Men's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Sneakers and athletic shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,25,3.35,13.40,21.65
+Sneakers and athletic shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,100,9.98,9.98,90.02
+Sneakers and athletic shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,200,25.47,12.73,174.53
+Sneakers and athletic shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Sneakers and athletic shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Sneakers and athletic shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Sneakers and athletic shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Sneakers and athletic shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Sneakers and athletic shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Sneakers and athletic shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Sneakers and athletic shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Sneakers and athletic shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Sneakers and athletic shoes,StockX,Verified Marketplace Level 1,,no,"The $5 minimum may not include processing. If it does not, the fee on a low price is higher.",,https://sellersfees.com/stockx-fee-calculator/,2026-11-23,25,5,20.00,20
+Sneakers and athletic shoes,StockX,Verified Marketplace Level 1,,no,"The $5 minimum may not include processing. If it does not, the fee on a low price is higher.",,https://sellersfees.com/stockx-fee-calculator/,2026-11-23,100,12,12.00,88
+Sneakers and athletic shoes,StockX,Verified Marketplace Level 1,,no,"The $5 minimum may not include processing. If it does not, the fee on a low price is higher.",,https://sellersfees.com/stockx-fee-calculator/,2026-11-23,200,24,12.00,176
+Sneakers and athletic shoes,eBay,"No Store | Men > Men's Shoes > Athletic Shoes, Women > Women's Shoes > Athletic Shoes",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Sneakers and athletic shoes,eBay,"No Store | Men > Men's Shoes > Athletic Shoes, Women > Women's Shoes > Athletic Shoes",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Sneakers and athletic shoes,eBay,"No Store | Men > Men's Shoes > Athletic Shoes, Women > Women's Shoes > Athletic Shoes",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,16,8.00,184
+Sneakers and athletic shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Sneakers and athletic shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Sneakers and athletic shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Sneakers and athletic shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Sneakers and athletic shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Sneakers and athletic shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Sneakers and athletic shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Sneakers and athletic shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Sneakers and athletic shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Sneakers and athletic shoes,GOAT,Rating 90 or above with prepaid,,yes,,"GOAT pays out only above a minimum balance: over $25 in its fee policy, over $10 in its selling policy.",https://sellersfees.com/goat-fee-calculator/,2026-11-23,25,7.89,31.56,17.11
+Sneakers and athletic shoes,GOAT,Rating 90 or above with prepaid,,yes,,"GOAT pays out only above a minimum balance: over $25 in its fee policy, over $10 in its selling policy.",https://sellersfees.com/goat-fee-calculator/,2026-11-23,100,16.98,16.98,83.02
+Sneakers and athletic shoes,GOAT,Rating 90 or above with prepaid,,yes,,"GOAT pays out only above a minimum balance: over $25 in its fee policy, over $10 in its selling policy.",https://sellersfees.com/goat-fee-calculator/,2026-11-23,200,29.1,14.55,170.9
+Sneakers and athletic shoes,Alias (GOAT selling app),Seller score 90 or higher / Prepaid shipping or consignment / Cash out,,yes,,Alias pays out only when your earnings are over $10.,https://sellersfees.com/alias-fee-calculator/,2026-11-23,25,8.11,32.44,16.89
+Sneakers and athletic shoes,Alias (GOAT selling app),Seller score 90 or higher / Prepaid shipping or consignment / Cash out,,yes,,Alias pays out only when your earnings are over $10.,https://sellersfees.com/alias-fee-calculator/,2026-11-23,100,17.4,17.40,82.6
+Sneakers and athletic shoes,Alias (GOAT selling app),Seller score 90 or higher / Prepaid shipping or consignment / Cash out,,yes,,Alias pays out only when your earnings are over $10.,https://sellersfees.com/alias-fee-calculator/,2026-11-23,200,29.8,14.90,170.2
+Sneakers and athletic shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Sneakers and athletic shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Sneakers and athletic shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Other shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Other shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Other shoes,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Other shoes,TikTok Shop,Shoes: Women's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Other shoes,TikTok Shop,Shoes: Women's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Other shoes,TikTok Shop,Shoes: Women's Shoes,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Other shoes,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,25,2.98,11.92,22.02
+Other shoes,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,100,8.9,8.90,91.1
+Other shoes,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,200,16.8,8.40,183.2
+Other shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,25,3.35,13.40,21.65
+Other shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,100,9.98,9.98,90.02
+Other shoes,Grailed,Your own label,,no,,,https://sellersfees.com/grailed-fee-calculator/,2026-11-23,200,25.47,12.73,174.53
+Other shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Other shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Other shoes,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Other shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Other shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Other shoes,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Other shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Other shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Other shoes,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Other shoes,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Other shoes,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Other shoes,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Other shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Other shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Other shoes,Amazon (Professional plan),Footwear | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Other shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Other shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Other shoes,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Other shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Other shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Other shoes,Amazon (Individual plan),Footwear | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Other shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Other shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Other shoes,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Handbags,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Handbags,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Handbags,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Handbags,TikTok Shop,Luggage & Bags: Women's Bags,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Handbags,TikTok Shop,Luggage & Bags: Women's Bags,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Handbags,TikTok Shop,Luggage & Bags: Women's Bags,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Handbags,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,25,2.98,11.92,22.02
+Handbags,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,100,8.9,8.90,91.1
+Handbags,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,200,16.8,8.40,183.2
+Handbags,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Handbags,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Handbags,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Handbags,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Handbags,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Handbags,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Handbags,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Handbags,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Handbags,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Handbags,Amazon (Professional plan),"Backpacks, Handbags, and Luggage | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Handbags,Amazon (Professional plan),"Backpacks, Handbags, and Luggage | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Handbags,Amazon (Professional plan),"Backpacks, Handbags, and Luggage | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Handbags,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Handbags,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Handbags,Walmart Marketplace,"Shoes, Handbags, Backpacks & Sunglasses | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Handbags,eBay,"No Store | Clothing, Shoes & Accessories > Women > Women's Bags & Handbags",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.15,16.60,20.85
+Handbags,eBay,"No Store | Clothing, Shoes & Accessories > Women > Women's Bags & Handbags",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.4,15.40,84.6
+Handbags,eBay,"No Store | Clothing, Shoes & Accessories > Women > Women's Bags & Handbags",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,30.4,15.20,169.6
+Handbags,Amazon (Individual plan),"Backpacks, Handbags, and Luggage | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Handbags,Amazon (Individual plan),"Backpacks, Handbags, and Luggage | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Handbags,Amazon (Individual plan),"Backpacks, Handbags, and Luggage | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Handbags,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Handbags,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Handbags,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+"Fine jewelry (gold, platinum, diamonds)",TikTok Shop,Jewelry Accessories & Derivatives: Gold,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.25,5.00,23.75
+"Fine jewelry (gold, platinum, diamonds)",TikTok Shop,Jewelry Accessories & Derivatives: Gold,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,5,5.00,95
+"Fine jewelry (gold, platinum, diamonds)",TikTok Shop,Jewelry Accessories & Derivatives: Gold,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,10,5.00,190
+"Fine jewelry (gold, platinum, diamonds)",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+"Fine jewelry (gold, platinum, diamonds)",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+"Fine jewelry (gold, platinum, diamonds)",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+"Fine jewelry (gold, platinum, diamonds)",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+"Fine jewelry (gold, platinum, diamonds)",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+"Fine jewelry (gold, platinum, diamonds)",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+"Fine jewelry (gold, platinum, diamonds)",Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+"Fine jewelry (gold, platinum, diamonds)",Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+"Fine jewelry (gold, platinum, diamonds)",Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+"Fine jewelry (gold, platinum, diamonds)",eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.15,16.60,20.85
+"Fine jewelry (gold, platinum, diamonds)",eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.4,15.40,84.6
+"Fine jewelry (gold, platinum, diamonds)",eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,30.4,15.20,169.6
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5,20.00,20
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,20,20.00,80
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,40,20.00,160
+"Fine jewelry (gold, platinum, diamonds)",Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+"Fine jewelry (gold, platinum, diamonds)",Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+"Fine jewelry (gold, platinum, diamonds)",Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+"Fine jewelry (gold, platinum, diamonds)",Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,5,20.00,20
+"Fine jewelry (gold, platinum, diamonds)",Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,20,20.00,80
+"Fine jewelry (gold, platinum, diamonds)",Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,40,20.00,160
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.99,23.96,19.01
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,20.99,20.99,79.01
+"Fine jewelry (gold, platinum, diamonds)",Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,40.99,20.50,159.01
+Fashion and silver jewelry,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Fashion and silver jewelry,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Fashion and silver jewelry,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Fashion and silver jewelry,TikTok Shop,Fashion Accessories: Costume Jewelry & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Fashion and silver jewelry,TikTok Shop,Fashion Accessories: Costume Jewelry & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Fashion and silver jewelry,TikTok Shop,Fashion Accessories: Costume Jewelry & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Fashion and silver jewelry,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,25,2.98,11.92,22.02
+Fashion and silver jewelry,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,100,8.9,8.90,91.1
+Fashion and silver jewelry,Curtsy,Native Curtsy listing,,no,,,https://sellersfees.com/curtsy-fee-calculator/,2026-11-23,200,16.8,8.40,183.2
+Fashion and silver jewelry,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Fashion and silver jewelry,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Fashion and silver jewelry,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Fashion and silver jewelry,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Fashion and silver jewelry,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Fashion and silver jewelry,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Fashion and silver jewelry,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Fashion and silver jewelry,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Fashion and silver jewelry,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Fashion and silver jewelry,eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.15,16.60,20.85
+Fashion and silver jewelry,eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.4,15.40,84.6
+Fashion and silver jewelry,eBay,"No Store | Jewelry & Watches (except Watches, Parts & Accessories)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,30.4,15.20,169.6
+Fashion and silver jewelry,Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5,20.00,20
+Fashion and silver jewelry,Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,20,20.00,80
+Fashion and silver jewelry,Amazon (Professional plan),Jewelry | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,40,20.00,160
+Fashion and silver jewelry,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Fashion and silver jewelry,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Fashion and silver jewelry,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Fashion and silver jewelry,Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,5,20.00,20
+Fashion and silver jewelry,Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,20,20.00,80
+Fashion and silver jewelry,Walmart Marketplace,Jewelry and Precious Metals | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,40,20.00,160
+Fashion and silver jewelry,Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.99,23.96,19.01
+Fashion and silver jewelry,Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,20.99,20.99,79.01
+Fashion and silver jewelry,Amazon (Individual plan),Jewelry | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,40.99,20.50,159.01
+Watches,TikTok Shop,Fashion Accessories: Fashion Watches & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Watches,TikTok Shop,Fashion Accessories: Fashion Watches & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Watches,TikTok Shop,Fashion Accessories: Fashion Watches & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Watches,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Watches,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Watches,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Watches,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Watches,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Watches,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Watches,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Watches,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Watches,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Watches,Walmart Marketplace,Watches | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Watches,Walmart Marketplace,Watches | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Watches,Walmart Marketplace,Watches | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Watches,eBay,"No Store | Jewelry & Watches > Watches, Parts & Accessories",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.15,16.60,20.85
+Watches,eBay,"No Store | Jewelry & Watches > Watches, Parts & Accessories",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.4,15.40,84.6
+Watches,eBay,"No Store | Jewelry & Watches > Watches, Parts & Accessories",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,30.4,15.20,169.6
+Watches,Amazon (Professional plan),Watches | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4,16.00,21
+Watches,Amazon (Professional plan),Watches | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16,16.00,84
+Watches,Amazon (Professional plan),Watches | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32,16.00,168
+Watches,Amazon (Individual plan),Watches | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.99,19.96,20.01
+Watches,Amazon (Individual plan),Watches | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16.99,16.99,83.01
+Watches,Amazon (Individual plan),Watches | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32.99,16.50,167.01
+Watches,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Watches,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Watches,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Beauty and personal care,TikTok Shop,Beauty & Personal Care: Makeup,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Beauty and personal care,TikTok Shop,Beauty & Personal Care: Makeup,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Beauty and personal care,TikTok Shop,Beauty & Personal Care: Makeup,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Beauty and personal care,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Beauty and personal care,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Beauty and personal care,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Beauty and personal care,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Beauty and personal care,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Beauty and personal care,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Beauty and personal care,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Beauty and personal care,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Beauty and personal care,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Beauty and personal care,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Beauty and personal care,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Beauty and personal care,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Beauty and personal care,Amazon (Professional plan),"Beauty, Health, and Personal Care | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Beauty and personal care,Amazon (Professional plan),"Beauty, Health, and Personal Care | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Beauty and personal care,Amazon (Professional plan),"Beauty, Health, and Personal Care | Professional",39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Beauty and personal care,Walmart Marketplace,"Beauty, Health and Personal Care | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Beauty and personal care,Walmart Marketplace,"Beauty, Health and Personal Care | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Beauty and personal care,Walmart Marketplace,"Beauty, Health and Personal Care | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Beauty and personal care,Amazon (Individual plan),"Beauty, Health, and Personal Care | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Beauty and personal care,Amazon (Individual plan),"Beauty, Health, and Personal Care | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Beauty and personal care,Amazon (Individual plan),"Beauty, Health, and Personal Care | Individual",,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Beauty and personal care,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Beauty and personal care,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Beauty and personal care,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Phones and tablets,Swappa,PayPal (processing excluded),,no,"Plus PayPal 3.49% + $0.49 or Stripe 2.9% + $0.30 on the buyer's whole payment, not included.",,https://sellersfees.com/swappa-fee-calculator/,2026-11-23,25,0.75,3.00,24.25
+Phones and tablets,Swappa,PayPal (processing excluded),,no,"Plus PayPal 3.49% + $0.49 or Stripe 2.9% + $0.30 on the buyer's whole payment, not included.",,https://sellersfees.com/swappa-fee-calculator/,2026-11-23,100,3,3.00,97
+Phones and tablets,Swappa,PayPal (processing excluded),,no,"Plus PayPal 3.49% + $0.49 or Stripe 2.9% + $0.30 on the buyer's whole payment, not included.",,https://sellersfees.com/swappa-fee-calculator/,2026-11-23,200,6,3.00,194
+Phones and tablets,TikTok Shop,Phones & Electronics: Phones & Tablets,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Phones and tablets,TikTok Shop,Phones & Electronics: Phones & Tablets,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Phones and tablets,TikTok Shop,Phones & Electronics: Phones & Tablets,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Phones and tablets,Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2,8.00,23
+Phones and tablets,Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8,8.00,92
+Phones and tablets,Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16,8.00,184
+Phones and tablets,Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,2,8.00,23
+Phones and tablets,Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,8,8.00,92
+Phones and tablets,Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,16,8.00,184
+Phones and tablets,Newegg Marketplace,"Non Elite, Cell Phones",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,25,2.29,9.16,22.71
+Phones and tablets,Newegg Marketplace,"Non Elite, Cell Phones",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,100,8.29,8.29,91.71
+Phones and tablets,Newegg Marketplace,"Non Elite, Cell Phones",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,200,16.29,8.14,183.71
+Phones and tablets,Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2.99,11.96,22.01
+Phones and tablets,Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8.99,8.99,91.01
+Phones and tablets,Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16.99,8.49,183.01
+Phones and tablets,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Phones and tablets,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Phones and tablets,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Phones and tablets,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Phones and tablets,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Phones and tablets,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Phones and tablets,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Phones and tablets,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Phones and tablets,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Phones and tablets,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Phones and tablets,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Phones and tablets,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Computers and laptops,TikTok Shop,"Computers & Office Equipment: Desktop Computers, Laptops & Tablets",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Computers and laptops,TikTok Shop,"Computers & Office Equipment: Desktop Computers, Laptops & Tablets",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Computers and laptops,TikTok Shop,"Computers & Office Equipment: Desktop Computers, Laptops & Tablets",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Computers and laptops,Walmart Marketplace,Personal Computers | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,1.5,6.00,23.5
+Computers and laptops,Walmart Marketplace,Personal Computers | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,6,6.00,94
+Computers and laptops,Walmart Marketplace,Personal Computers | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,12,6.00,188
+Computers and laptops,Amazon (Professional plan),Computers | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2,8.00,23
+Computers and laptops,Amazon (Professional plan),Computers | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8,8.00,92
+Computers and laptops,Amazon (Professional plan),Computers | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16,8.00,184
+Computers and laptops,Amazon (Individual plan),Computers | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2.99,11.96,22.01
+Computers and laptops,Amazon (Individual plan),Computers | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8.99,8.99,91.01
+Computers and laptops,Amazon (Individual plan),Computers | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16.99,8.49,183.01
+Computers and laptops,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Computers and laptops,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Computers and laptops,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Computers and laptops,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Computers and laptops,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Computers and laptops,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Computers and laptops,Newegg Marketplace,"Non Elite, Computer Hardware",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,25,2.79,11.16,22.21
+Computers and laptops,Newegg Marketplace,"Non Elite, Computer Hardware",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,100,10.29,10.29,89.71
+Computers and laptops,Newegg Marketplace,"Non Elite, Computer Hardware",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,200,20.29,10.14,179.71
+Computers and laptops,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Computers and laptops,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Computers and laptops,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Computers and laptops,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Computers and laptops,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Computers and laptops,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+"TVs, audio and cameras",TikTok Shop,Phones & Electronics: Audio & Video,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+"TVs, audio and cameras",TikTok Shop,Phones & Electronics: Audio & Video,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+"TVs, audio and cameras",TikTok Shop,Phones & Electronics: Audio & Video,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+"TVs, audio and cameras",Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2,8.00,23
+"TVs, audio and cameras",Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8,8.00,92
+"TVs, audio and cameras",Amazon (Professional plan),Consumer Electronics | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16,8.00,184
+"TVs, audio and cameras",Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,2,8.00,23
+"TVs, audio and cameras",Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,8,8.00,92
+"TVs, audio and cameras",Walmart Marketplace,Consumer Electronics | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,16,8.00,184
+"TVs, audio and cameras",Newegg Marketplace,"Non Elite, Consumer Electronics",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,25,2.29,9.16,22.71
+"TVs, audio and cameras",Newegg Marketplace,"Non Elite, Consumer Electronics",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,100,8.29,8.29,91.71
+"TVs, audio and cameras",Newegg Marketplace,"Non Elite, Consumer Electronics",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,200,16.29,8.14,183.71
+"TVs, audio and cameras",Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,2.99,11.96,22.01
+"TVs, audio and cameras",Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,8.99,8.99,91.01
+"TVs, audio and cameras",Amazon (Individual plan),Consumer Electronics | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,16.99,8.49,183.01
+"TVs, audio and cameras",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+"TVs, audio and cameras",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+"TVs, audio and cameras",Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+"TVs, audio and cameras",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+"TVs, audio and cameras",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+"TVs, audio and cameras",Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+"TVs, audio and cameras",Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+"TVs, audio and cameras",Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+"TVs, audio and cameras",Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+"TVs, audio and cameras",eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+"TVs, audio and cameras",eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+"TVs, audio and cameras",eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Phone and electronics accessories,TikTok Shop,Phones & Electronics: Mobile Phone Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Phone and electronics accessories,TikTok Shop,Phones & Electronics: Mobile Phone Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Phone and electronics accessories,TikTok Shop,Phones & Electronics: Mobile Phone Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Phone and electronics accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Phone and electronics accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Phone and electronics accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Phone and electronics accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Phone and electronics accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Phone and electronics accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Phone and electronics accessories,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Phone and electronics accessories,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Phone and electronics accessories,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Phone and electronics accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Phone and electronics accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Phone and electronics accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Phone and electronics accessories,Amazon (Professional plan),Electronics Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Phone and electronics accessories,Amazon (Professional plan),Electronics Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Phone and electronics accessories,Amazon (Professional plan),Electronics Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,23,11.50,177
+Phone and electronics accessories,Walmart Marketplace,Electronics Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Phone and electronics accessories,Walmart Marketplace,Electronics Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Phone and electronics accessories,Walmart Marketplace,Electronics Accessories | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,23,11.50,177
+Phone and electronics accessories,Amazon (Individual plan),Electronics Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Phone and electronics accessories,Amazon (Individual plan),Electronics Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Phone and electronics accessories,Amazon (Individual plan),Electronics Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,23.99,11.99,176.01
+Video games,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Video games,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Video games,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Video games,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Video games,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Video games,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Video games,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Video games,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Video games,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Video games,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Video games,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Video games,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Video games,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Video games,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Video games,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Video games,Walmart Marketplace,Software & Computer Video Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Video games,Walmart Marketplace,Software & Computer Video Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Video games,Walmart Marketplace,Software & Computer Video Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Video games,Amazon (Professional plan),Video Games and Gaming Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.55,22.20,19.45
+Video games,Amazon (Professional plan),Video Games and Gaming Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16.8,16.80,83.2
+Video games,Amazon (Professional plan),Video Games and Gaming Accessories | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,31.8,15.90,168.2
+Video games,Amazon (Individual plan),Video Games and Gaming Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,6.54,26.16,18.46
+Video games,Amazon (Individual plan),Video Games and Gaming Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.79,17.79,82.21
+Video games,Amazon (Individual plan),Video Games and Gaming Accessories | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32.79,16.39,167.21
+Game consoles,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Game consoles,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Game consoles,TikTok Shop,Phones & Electronics: Gaming & Consoles,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Game consoles,Walmart Marketplace,Video Game Consoles | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,2,8.00,23
+Game consoles,Walmart Marketplace,Video Game Consoles | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,8,8.00,92
+Game consoles,Walmart Marketplace,Video Game Consoles | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,16,8.00,184
+Game consoles,Newegg Marketplace,"Non Elite, Video Game Consoles",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,25,2.29,9.16,22.71
+Game consoles,Newegg Marketplace,"Non Elite, Video Game Consoles",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,100,8.29,8.29,91.71
+Game consoles,Newegg Marketplace,"Non Elite, Video Game Consoles",,no,"Plus $0.99 a month for each unique item sold on the Non-Elite plan, not included.",,https://sellersfees.com/newegg-fee-calculator/,2026-11-23,200,16.29,8.14,183.71
+Game consoles,Amazon (Professional plan),Video Game Consoles | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Game consoles,Amazon (Professional plan),Video Game Consoles | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,9.8,9.80,90.2
+Game consoles,Amazon (Professional plan),Video Game Consoles | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,17.8,8.90,182.2
+Game consoles,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Game consoles,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Game consoles,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Game consoles,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Game consoles,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Game consoles,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Game consoles,Amazon (Individual plan),Video Game Consoles | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.79,19.16,20.21
+Game consoles,Amazon (Individual plan),Video Game Consoles | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,10.79,10.79,89.21
+Game consoles,Amazon (Individual plan),Video Game Consoles | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,18.79,9.39,181.21
+Game consoles,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Game consoles,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Game consoles,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Game consoles,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Game consoles,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Game consoles,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Trading cards,Fanatics Collect (formerly PWCC),Buy Now below 120 percent of market value,,no,,,https://sellersfees.com/fanatics-collect-fee-calculator/,2026-11-23,25,1.5,6.00,23.5
+Trading cards,Fanatics Collect (formerly PWCC),Buy Now below 120 percent of market value,,no,,,https://sellersfees.com/fanatics-collect-fee-calculator/,2026-11-23,100,6,6.00,94
+Trading cards,Fanatics Collect (formerly PWCC),Buy Now below 120 percent of market value,,no,,,https://sellersfees.com/fanatics-collect-fee-calculator/,2026-11-23,200,12,6.00,188
+Trading cards,TikTok Shop,Collectibles: Trading Cards & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Trading cards,TikTok Shop,Collectibles: Trading Cards & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Trading cards,TikTok Shop,Collectibles: Trading Cards & Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Trading cards,CollX,Standard seller,,no,Plus a $2 fee each time you withdraw your balance (any number of sales). Waived for CollX Gold.,,https://sellersfees.com/collx-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Trading cards,CollX,Standard seller,,no,Plus a $2 fee each time you withdraw your balance (any number of sales). Waived for CollX Gold.,,https://sellersfees.com/collx-fee-calculator/,2026-11-23,100,10,10.00,90
+Trading cards,CollX,Standard seller,,no,Plus a $2 fee each time you withdraw your balance (any number of sales). Waived for CollX Gold.,,https://sellersfees.com/collx-fee-calculator/,2026-11-23,200,20,10.00,180
+Trading cards,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Trading cards,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Trading cards,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Trading cards,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Trading cards,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Trading cards,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Trading cards,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Trading cards,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Trading cards,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Trading cards,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.71,14.84,21.29
+Trading cards,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,13.65,13.65,86.35
+Trading cards,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,26.9,13.45,173.1
+Trading cards,COMC,Fixed price retained as COMC credit,,yes,,A check mailed in the US costs $5 more in store credit.,https://sellersfees.com/comc-fee-calculator/,2026-11-23,25,4.53,18.12,20.47
+Trading cards,COMC,Fixed price retained as COMC credit,,yes,,A check mailed in the US costs $5 more in store credit.,https://sellersfees.com/comc-fee-calculator/,2026-11-23,100,15.4,15.40,84.6
+Trading cards,COMC,Fixed price retained as COMC credit,,yes,,A check mailed in the US costs $5 more in store credit.,https://sellersfees.com/comc-fee-calculator/,2026-11-23,200,29.9,14.95,170.1
+Comic books,TikTok Shop,Collectibles: Entertainment,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Comic books,TikTok Shop,Collectibles: Entertainment,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Comic books,TikTok Shop,Collectibles: Entertainment,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Comic books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Comic books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Comic books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Comic books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Comic books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Comic books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Comic books,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Comic books,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Comic books,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Comic books,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.71,14.84,21.29
+Comic books,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,13.65,13.65,86.35
+Comic books,eBay,"No Store | Select Collectibles: Comic Books & Memorabilia, Non-Sport Trading Cards, Sports Trading Cards, Collectible Card Games",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,26.9,13.45,173.1
+Toys and action figures,TikTok Shop,Toys & Hobbies: Classic & Novelty Toys,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Toys and action figures,TikTok Shop,Toys & Hobbies: Classic & Novelty Toys,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Toys and action figures,TikTok Shop,Toys & Hobbies: Classic & Novelty Toys,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Toys and action figures,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Toys and action figures,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Toys and action figures,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Toys and action figures,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Toys and action figures,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Toys and action figures,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Toys and action figures,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Toys and action figures,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Toys and action figures,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Toys and action figures,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Toys and action figures,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Toys and action figures,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Toys and action figures,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Toys and action figures,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Toys and action figures,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Toys and action figures,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Toys and action figures,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Toys and action figures,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Toys and action figures,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Toys and action figures,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Toys and action figures,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+LEGO,BrickLink,PayPal Checkout domestic standard,,no,,,https://sellersfees.com/bricklink-fee-calculator/,2026-11-17,25,2.11,8.44,22.89
+LEGO,BrickLink,PayPal Checkout domestic standard,,no,,,https://sellersfees.com/bricklink-fee-calculator/,2026-11-17,100,6.98,6.98,93.02
+LEGO,BrickLink,PayPal Checkout domestic standard,,no,,,https://sellersfees.com/bricklink-fee-calculator/,2026-11-17,200,13.47,6.74,186.53
+LEGO,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+LEGO,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+LEGO,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+LEGO,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+LEGO,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+LEGO,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+LEGO,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+LEGO,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+LEGO,Whatnot,"Cards, toys, comics, bags, jewelry",,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+LEGO,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+LEGO,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+LEGO,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+LEGO,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+LEGO,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+LEGO,Amazon (Professional plan),Toys and Games | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+LEGO,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+LEGO,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+LEGO,Walmart Marketplace,Toys & Games | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+LEGO,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+LEGO,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+LEGO,Amazon (Individual plan),Toys and Games | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Coins and paper money,USA Coin Book,Domestic PayPal Checkout,,no,,,https://sellersfees.com/usa-coin-book-fee-calculator/,2026-11-23,25,1.86,7.44,23.14
+Coins and paper money,USA Coin Book,Domestic PayPal Checkout,,no,,,https://sellersfees.com/usa-coin-book-fee-calculator/,2026-11-23,100,5.98,5.98,94.02
+Coins and paper money,USA Coin Book,Domestic PayPal Checkout,,no,,,https://sellersfees.com/usa-coin-book-fee-calculator/,2026-11-23,200,11.47,5.74,188.53
+Coins and paper money,Whatnot,Coins and money,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,2.03,8.12,22.97
+Coins and paper money,Whatnot,Coins and money,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,7.2,7.20,92.8
+Coins and paper money,Whatnot,Coins and money,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,14.1,7.05,185.9
+Coins and paper money,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Coins and paper money,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Coins and paper money,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Coins and paper money,eBay,No Store | Coins & Paper Money (except Bullion),,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.71,14.84,21.29
+Coins and paper money,eBay,No Store | Coins & Paper Money (except Bullion),,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,13.65,13.65,86.35
+Coins and paper money,eBay,No Store | Coins & Paper Money (except Bullion),,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,26.9,13.45,173.1
+Books,TikTok Shop,"Books, Magazines & Audio: Literature & Art",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Books,TikTok Shop,"Books, Magazines & Audio: Literature & Art",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Books,TikTok Shop,"Books, Magazines & Audio: Literature & Art",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Books,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Books,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Books,Walmart Marketplace,Books | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Books,Walmart Marketplace,Books | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Books,Walmart Marketplace,Books | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Books,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.23,16.92,20.77
+Books,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.7,15.70,84.3
+Books,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,31,15.50,169
+Books,AbeBooks,Basic with platform checkout,,no,,,https://sellersfees.com/abebooks-fee-calculator/,2026-11-23,25,4.75,19.00,20.25
+Books,AbeBooks,Basic with platform checkout,,no,,,https://sellersfees.com/abebooks-fee-calculator/,2026-11-23,100,16,16.00,84
+Books,AbeBooks,Basic with platform checkout,,no,,,https://sellersfees.com/abebooks-fee-calculator/,2026-11-23,200,31,15.50,169
+Books,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.55,22.20,19.45
+Books,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16.8,16.80,83.2
+Books,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,31.8,15.90,168.2
+Books,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,6.54,26.16,18.46
+Books,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.79,17.79,82.21
+Books,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32.79,16.39,167.21
+Books,Biblio,Option A with Biblio checkout,,no,,"Plus a monthly subscription based on your inventory, not included.",https://sellersfees.com/biblio-fee-calculator/,2026-11-23,25,4.83,19.32,20.17
+Books,Biblio,Option A with Biblio checkout,,no,,"Plus a monthly subscription based on your inventory, not included.",https://sellersfees.com/biblio-fee-calculator/,2026-11-23,100,17.95,17.95,82.05
+Books,Biblio,Option A with Biblio checkout,,no,,"Plus a monthly subscription based on your inventory, not included.",https://sellersfees.com/biblio-fee-calculator/,2026-11-23,200,35.45,17.73,164.55
+Vinyl records,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Vinyl records,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Vinyl records,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Vinyl records,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Vinyl records,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Vinyl records,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Vinyl records,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Vinyl records,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Vinyl records,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Vinyl records,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Vinyl records,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Vinyl records,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Vinyl records,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Vinyl records,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Vinyl records,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Vinyl records,Walmart Marketplace,Music | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Vinyl records,Walmart Marketplace,Music | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Vinyl records,Walmart Marketplace,Music | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Vinyl records,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.55,22.20,19.45
+Vinyl records,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16.8,16.80,83.2
+Vinyl records,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,31.8,15.90,168.2
+Vinyl records,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,6.54,26.16,18.46
+Vinyl records,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.79,17.79,82.21
+Vinyl records,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32.79,16.39,167.21
+CDs and DVDs,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+CDs and DVDs,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+CDs and DVDs,TikTok Shop,"Books, Magazines & Audio: Video & Music",,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+CDs and DVDs,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+CDs and DVDs,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+CDs and DVDs,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+CDs and DVDs,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+CDs and DVDs,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+CDs and DVDs,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+CDs and DVDs,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+CDs and DVDs,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+CDs and DVDs,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+CDs and DVDs,Walmart Marketplace,Video & DVD | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+CDs and DVDs,Walmart Marketplace,Video & DVD | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+CDs and DVDs,Walmart Marketplace,Video & DVD | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+CDs and DVDs,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,4.23,16.92,20.77
+CDs and DVDs,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,15.7,15.70,84.3
+CDs and DVDs,eBay,"No Store | Books & Magazines, Movies & TV (except Movie NFTs), Music (except Vinyl Records and Music NFTs)",,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,31,15.50,169
+CDs and DVDs,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,5.55,22.20,19.45
+CDs and DVDs,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,16.8,16.80,83.2
+CDs and DVDs,Amazon (Professional plan),Books DVD Music and Software | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,31.8,15.90,168.2
+CDs and DVDs,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,6.54,26.16,18.46
+CDs and DVDs,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,17.79,17.79,82.21
+CDs and DVDs,Amazon (Individual plan),Books DVD Music and Software | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,32.79,16.39,167.21
+Guitars and basses,eBay,No Store | Musical Instruments & Gear > Guitars & Basses,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,2.08,8.32,22.92
+Guitars and basses,eBay,No Store | Musical Instruments & Gear > Guitars & Basses,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,7.1,7.10,92.9
+Guitars and basses,eBay,No Store | Musical Instruments & Gear > Guitars & Basses,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,13.8,6.90,186.2
+Guitars and basses,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,25,1.88,7.52,23.12
+Guitars and basses,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,100,7.5,7.50,92.5
+Guitars and basses,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,200,15,7.50,185
+Guitars and basses,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,25,2.54,10.16,22.46
+Guitars and basses,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,100,8.68,8.68,91.32
+Guitars and basses,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,200,16.87,8.44,183.13
+Guitars and basses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Guitars and basses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Guitars and basses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Guitars and basses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Guitars and basses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Guitars and basses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Guitars and basses,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3,12.00,22
+Guitars and basses,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,12,12.00,88
+Guitars and basses,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,24,12.00,176
+Guitars and basses,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Guitars and basses,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Guitars and basses,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Guitars and basses,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Guitars and basses,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Guitars and basses,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Other musical instruments and gear,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,25,1.88,7.52,23.12
+Other musical instruments and gear,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,100,7.5,7.50,92.5
+Other musical instruments and gear,Sweetwater Gear Exchange,"PayPal, Venmo or bank payout",,no,,,https://sellersfees.com/sweetwater-used-gear-fee-calculator/,2026-11-23,200,15,7.50,185
+Other musical instruments and gear,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,25,2.54,10.16,22.46
+Other musical instruments and gear,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,100,8.68,8.68,91.32
+Other musical instruments and gear,Reverb,Standard seller,,no,,,https://sellersfees.com/reverb-fee-calculator/,2026-11-23,200,16.87,8.44,183.13
+Other musical instruments and gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Other musical instruments and gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Other musical instruments and gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Other musical instruments and gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Other musical instruments and gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Other musical instruments and gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Other musical instruments and gear,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3,12.00,22
+Other musical instruments and gear,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,12,12.00,88
+Other musical instruments and gear,Walmart Marketplace,Musical Instruments | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,24,12.00,176
+Other musical instruments and gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Other musical instruments and gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Other musical instruments and gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Other musical instruments and gear,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Other musical instruments and gear,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Other musical instruments and gear,Amazon (Professional plan),Musical Instruments and AV Production | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Other musical instruments and gear,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Other musical instruments and gear,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Other musical instruments and gear,Amazon (Individual plan),Musical Instruments and AV Production | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Home decor and kitchen,TikTok Shop,Home Supplies: Home Decor,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Home decor and kitchen,TikTok Shop,Home Supplies: Home Decor,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Home decor and kitchen,TikTok Shop,Home Supplies: Home Decor,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Home decor and kitchen,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Home decor and kitchen,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Home decor and kitchen,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Home decor and kitchen,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Home decor and kitchen,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Home decor and kitchen,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Home decor and kitchen,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Home decor and kitchen,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Home decor and kitchen,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Home decor and kitchen,Amazon (Professional plan),Home and Kitchen | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Home decor and kitchen,Amazon (Professional plan),Home and Kitchen | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Home decor and kitchen,Amazon (Professional plan),Home and Kitchen | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Home decor and kitchen,Walmart Marketplace,"Home, Kitchen, Decor & Garden | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Home decor and kitchen,Walmart Marketplace,"Home, Kitchen, Decor & Garden | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Home decor and kitchen,Walmart Marketplace,"Home, Kitchen, Decor & Garden | Standard or Rising Seller",,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Home decor and kitchen,Amazon (Individual plan),Home and Kitchen | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Home decor and kitchen,Amazon (Individual plan),Home and Kitchen | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Home decor and kitchen,Amazon (Individual plan),Home and Kitchen | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Home decor and kitchen,Poshmark Home,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-home-fee-calculator/,2026-11-23,25,5,20.00,20
+Home decor and kitchen,Poshmark Home,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-home-fee-calculator/,2026-11-23,100,20,20.00,80
+Home decor and kitchen,Poshmark Home,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-home-fee-calculator/,2026-11-23,200,40,20.00,160
+Home decor and kitchen,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,25,10,40.00,15
+Home decor and kitchen,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,100,40,40.00,60
+Home decor and kitchen,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,200,80,40.00,120
+Furniture,TikTok Shop,Furniture: Indoor Furniture,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Furniture,TikTok Shop,Furniture: Indoor Furniture,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Furniture,TikTok Shop,Furniture: Indoor Furniture,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Furniture,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Furniture,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Furniture,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Furniture,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Furniture,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Furniture,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Furniture,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Furniture,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Furniture,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Furniture,Amazon (Professional plan),Furniture | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Furniture,Amazon (Professional plan),Furniture | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Furniture,Amazon (Professional plan),Furniture | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Furniture,Walmart Marketplace,Indoor & Outdoor Furniture | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Furniture,Walmart Marketplace,Indoor & Outdoor Furniture | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Furniture,Walmart Marketplace,Indoor & Outdoor Furniture | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Furniture,Amazon (Individual plan),Furniture | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Furniture,Amazon (Individual plan),Furniture | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Furniture,Amazon (Individual plan),Furniture | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Furniture,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,25,10,40.00,15
+Furniture,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,100,40,40.00,60
+Furniture,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,200,80,40.00,120
+Antiques and vintage,TIAS,Starter,9.99,no,,,https://sellersfees.com/tias-fee-calculator/,2026-11-23,25,2,8.00,23
+Antiques and vintage,TIAS,Starter,9.99,no,,,https://sellersfees.com/tias-fee-calculator/,2026-11-23,100,8,8.00,92
+Antiques and vintage,TIAS,Starter,9.99,no,,,https://sellersfees.com/tias-fee-calculator/,2026-11-23,200,16,8.00,184
+Antiques and vintage,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,25,2.83,11.32,22.17
+Antiques and vintage,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,100,9.95,9.95,90.05
+Antiques and vintage,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,200,19.45,9.72,180.55
+Antiques and vintage,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Antiques and vintage,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Antiques and vintage,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Antiques and vintage,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Antiques and vintage,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Antiques and vintage,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Antiques and vintage,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Antiques and vintage,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Antiques and vintage,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Antiques and vintage,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,25,10,40.00,15
+Antiques and vintage,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,100,40,40.00,60
+Antiques and vintage,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,200,80,40.00,120
+Handmade items,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,25,2.83,11.32,22.17
+Handmade items,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,100,9.95,9.95,90.05
+Handmade items,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,200,19.45,9.72,180.55
+Handmade items,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Handmade items,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Handmade items,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Handmade items,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Handmade items,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Handmade items,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Handmade items,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Handmade items,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Handmade items,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Original art,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,25,2.83,11.32,22.17
+Original art,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,100,9.95,9.95,90.05
+Original art,Etsy,Below 10000 USD in prior 365 days and never previously qualified,,no,,,https://sellersfees.com/etsy-fee-calculator/,2026-11-23,200,19.45,9.72,180.55
+Original art,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Original art,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Original art,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Original art,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Original art,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Original art,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Original art,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,25,10,40.00,15
+Original art,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,100,40,40.00,60
+Original art,Chairish,"Consignor vintage, Monthly billing",,no,,,https://sellersfees.com/chairish-fee-calculator/,2026-11-23,200,80,40.00,120
+Original art,Indiewalls,,,no,,"Actual shipping and applicable taxes are also deducted, not included: amounts are not published.",https://sellersfees.com/indiewalls-fee-calculator/,2026-11-23,25,10,40.00,15
+Original art,Indiewalls,,,no,,"Actual shipping and applicable taxes are also deducted, not included: amounts are not published.",https://sellersfees.com/indiewalls-fee-calculator/,2026-11-23,100,40,40.00,60
+Original art,Indiewalls,,,no,,"Actual shipping and applicable taxes are also deducted, not included: amounts are not published.",https://sellersfees.com/indiewalls-fee-calculator/,2026-11-23,200,80,40.00,120
+Original art,Saatchi Art,Original artwork,,no,,,https://sellersfees.com/saatchi-art-fee-calculator/,2026-11-23,25,10,40.00,15
+Original art,Saatchi Art,Original artwork,,no,,,https://sellersfees.com/saatchi-art-fee-calculator/,2026-11-23,100,40,40.00,60
+Original art,Saatchi Art,Original artwork,,no,,,https://sellersfees.com/saatchi-art-fee-calculator/,2026-11-23,200,80,40.00,120
+Original art,Artfinder,Starter,,no,,,https://sellersfees.com/artfinder-fee-calculator/,2026-11-23,25,12.5,50.00,12.5
+Original art,Artfinder,Starter,,no,,,https://sellersfees.com/artfinder-fee-calculator/,2026-11-23,100,50,50.00,50
+Original art,Artfinder,Starter,,no,,,https://sellersfees.com/artfinder-fee-calculator/,2026-11-23,200,100,50.00,100
+Sports and outdoor gear,TikTok Shop,Sports & Outdoor: Fitness,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Sports and outdoor gear,TikTok Shop,Sports & Outdoor: Fitness,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Sports and outdoor gear,TikTok Shop,Sports & Outdoor: Fitness,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Sports and outdoor gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Sports and outdoor gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Sports and outdoor gear,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Sports and outdoor gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Sports and outdoor gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Sports and outdoor gear,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Sports and outdoor gear,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Sports and outdoor gear,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Sports and outdoor gear,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Sports and outdoor gear,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,25,3.53,14.12,21.47
+Sports and outdoor gear,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,100,13.2,13.20,86.8
+Sports and outdoor gear,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,200,26.1,13.05,173.9
+Sports and outdoor gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Sports and outdoor gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Sports and outdoor gear,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Sports and outdoor gear,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Sports and outdoor gear,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Sports and outdoor gear,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Sports and outdoor gear,Walmart Marketplace,Outdoors Products and Sports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Sports and outdoor gear,Walmart Marketplace,Outdoors Products and Sports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Sports and outdoor gear,Walmart Marketplace,Outdoors Products and Sports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Sports and outdoor gear,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Sports and outdoor gear,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Sports and outdoor gear,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Bikes and frames,buycycle,Bikes and frames,,no,,,https://sellersfees.com/buycycle-fee-calculator/,2026-11-23,25,1.88,7.52,23.12
+Bikes and frames,buycycle,Bikes and frames,,no,,,https://sellersfees.com/buycycle-fee-calculator/,2026-11-23,100,7.5,7.50,92.5
+Bikes and frames,buycycle,Bikes and frames,,no,,,https://sellersfees.com/buycycle-fee-calculator/,2026-11-23,200,15,7.50,185
+Bikes and frames,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Bikes and frames,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Bikes and frames,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Bikes and frames,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Bikes and frames,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Bikes and frames,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Bikes and frames,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,25,3.53,14.12,21.47
+Bikes and frames,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,100,13.2,13.20,86.8
+Bikes and frames,SidelineSwap,6 or more sales to date with Platform label,,no,,,https://sellersfees.com/sidelineswap-fee-calculator/,2026-11-23,200,26.1,13.05,173.9
+Bikes and frames,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Bikes and frames,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Bikes and frames,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Bikes and frames,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Bikes and frames,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Bikes and frames,Amazon (Professional plan),Sports and Outdoors | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Bikes and frames,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Bikes and frames,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Bikes and frames,Amazon (Individual plan),Sports and Outdoors | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Car parts and accessories,TikTok Shop,Automotive & Motorcycle: Car Exterior Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Car parts and accessories,TikTok Shop,Automotive & Motorcycle: Car Exterior Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Car parts and accessories,TikTok Shop,Automotive & Motorcycle: Car Exterior Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Car parts and accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Car parts and accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Car parts and accessories,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Car parts and accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Car parts and accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Car parts and accessories,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Car parts and accessories,Amazon (Professional plan),Automotive and Powersports | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3,12.00,22
+Car parts and accessories,Amazon (Professional plan),Automotive and Powersports | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,12,12.00,88
+Car parts and accessories,Amazon (Professional plan),Automotive and Powersports | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,24,12.00,176
+Car parts and accessories,Walmart Marketplace,Automotive & Powersports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3,12.00,22
+Car parts and accessories,Walmart Marketplace,Automotive & Powersports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,12,12.00,88
+Car parts and accessories,Walmart Marketplace,Automotive & Powersports | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,24,12.00,176
+Car parts and accessories,Amazon (Individual plan),Automotive and Powersports | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.99,15.96,21.01
+Car parts and accessories,Amazon (Individual plan),Automotive and Powersports | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,12.99,12.99,87.01
+Car parts and accessories,Amazon (Individual plan),Automotive and Powersports | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,24.99,12.49,175.01
+Car parts and accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Car parts and accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Car parts and accessories,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Tools,TikTok Shop,Tools & Hardware: Hand Tools,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Tools,TikTok Shop,Tools & Hardware: Hand Tools,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Tools,TikTok Shop,Tools & Hardware: Hand Tools,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Tools,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Tools,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Tools,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Tools,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Tools,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Tools,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Tools,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Tools,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Tools,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Tools,Amazon (Professional plan),Tools and Home Improvement | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Tools,Amazon (Professional plan),Tools and Home Improvement | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Tools,Amazon (Professional plan),Tools and Home Improvement | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Tools,Walmart Marketplace,Tools & Home Improvement | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Tools,Walmart Marketplace,Tools & Home Improvement | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Tools,Walmart Marketplace,Tools & Home Improvement | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Tools,Amazon (Individual plan),Tools and Home Improvement | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Tools,Amazon (Individual plan),Tools and Home Improvement | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Tools,Amazon (Individual plan),Tools and Home Improvement | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Pet supplies,TikTok Shop,Pet Supplies: Dog & Cat Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,25,1.5,6.00,23.5
+Pet supplies,TikTok Shop,Pet Supplies: Dog & Cat Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,100,6,6.00,94
+Pet supplies,TikTok Shop,Pet Supplies: Dog & Cat Accessories,,no,,,https://sellersfees.com/tiktok-shop-fee-calculator/,2026-11-12,200,12,6.00,188
+Pet supplies,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Pet supplies,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Pet supplies,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Pet supplies,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Pet supplies,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Pet supplies,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Pet supplies,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Pet supplies,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Pet supplies,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Pet supplies,Amazon (Professional plan),Pet Supplies | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Pet supplies,Amazon (Professional plan),Pet Supplies | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Pet supplies,Amazon (Professional plan),Pet Supplies | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Pet supplies,Walmart Marketplace,Pet Supplies | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Pet supplies,Walmart Marketplace,Pet Supplies | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Pet supplies,Walmart Marketplace,Pet Supplies | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Pet supplies,Amazon (Individual plan),Pet Supplies | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Pet supplies,Amazon (Individual plan),Pet Supplies | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Pet supplies,Amazon (Individual plan),Pet Supplies | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01
+Wedding dresses,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,25,1.28,5.12,23.72
+Wedding dresses,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,100,3.75,3.75,96.25
+Wedding dresses,Depop,Seller-arranged shipping,,no,,,https://sellersfees.com/depop-fee-calculator/,2026-11-23,200,7.05,3.52,192.95
+Wedding dresses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Wedding dresses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Wedding dresses,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Wedding dresses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Wedding dresses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Wedding dresses,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Wedding dresses,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Wedding dresses,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Wedding dresses,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Wedding dresses,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,25,5,20.00,20
+Wedding dresses,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,100,20,20.00,80
+Wedding dresses,Poshmark,,,no,,"Texas sellers also pay the Texas Seller Fee Tax, not included: its rate is not published.",https://sellersfees.com/poshmark-fee-calculator/,2026-11-23,200,40,20.00,160
+Anything else,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Anything else,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,100,10,10.00,90
+Anything else,Facebook Marketplace,"US shipped Marketplace checkout, one item",,no,Payment provider fees may be added. Facebook does not publish them.,,https://sellersfees.com/facebook-marketplace-fee-calculator/,2026-11-23,200,20,10.00,180
+Anything else,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,25,2.5,10.00,22.5
+Anything else,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,100,10,10.00,90
+Anything else,Mercari,Current US listings,,no,,,https://sellersfees.com/mercari-fee-calculator/,2026-11-23,200,20,10.00,180
+Anything else,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,25,3.03,12.12,21.97
+Anything else,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,100,11.2,11.20,88.8
+Anything else,Whatnot,Most categories,,no,,,https://sellersfees.com/whatnot-fee-calculator/,2026-11-23,200,22.1,11.05,177.9
+Anything else,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,25,3.8,15.20,21.2
+Anything else,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,100,14,14.00,86
+Anything else,eBay,No Store | Most categories,,no,,,https://sellersfees.com/ebay-fee-calculator/,2026-11-23,200,27.6,13.80,172.4
+Anything else,Amazon (Professional plan),Everything Else | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,3.75,15.00,21.25
+Anything else,Amazon (Professional plan),Everything Else | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15,15.00,85
+Anything else,Amazon (Professional plan),Everything Else | Professional,39.99,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30,15.00,170
+Anything else,Walmart Marketplace,Everything Else | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,25,3.75,15.00,21.25
+Anything else,Walmart Marketplace,Everything Else | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,100,15,15.00,85
+Anything else,Walmart Marketplace,Everything Else | Standard or Rising Seller,,no,,,https://sellersfees.com/walmart-fee-calculator/,2026-11-17,200,30,15.00,170
+Anything else,Amazon (Individual plan),Everything Else | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,25,4.74,18.96,20.26
+Anything else,Amazon (Individual plan),Everything Else | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,100,15.99,15.99,84.01
+Anything else,Amazon (Individual plan),Everything Else | Individual,,no,,,https://sellersfees.com/amazon-fee-calculator/,2026-11-23,200,30.99,15.50,169.01

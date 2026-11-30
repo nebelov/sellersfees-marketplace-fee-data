@@ -1,2 +1,39 @@
-# sellersfees-marketplace-fee-data
-Open U.S. marketplace selling fee scenarios with source notes and reproducible CSV tools.
+# U.S. marketplace selling fees dataset
+
+This November 2026 snapshot covers published selling fees for 37 item types across 33 U.S. online marketplaces. It models what each seller pays and keeps on a $25, $100 or $200 sale. The source table has 308 marketplace and item scenarios. Amazon plans and Poshmark Home appear as separate display names where a plan or category changes the comparison. [Original SellersFees study and methodology](https://sellersfees.com/seller-fees-study/)
+
+## Download and run
+
+| File | Use |
+| --- | --- |
+| [seller-fees-study.csv](seller-fees-study.csv) | Original data, one row per item, marketplace and category or plan |
+| [seller-fees-study-long.csv](seller-fees-study-long.csv) | Same values in 924 rows, one per modeled price |
+| [compare_fees.py](compare_fees.py) | Print a readable comparison for an item at one of the three prices |
+| [reshape_fees.py](reshape_fees.py) | Rebuild the long CSV from the original |
+
+Download the files together. Both scripts use Python 3 and its standard library.
+
+```sh
+python3 compare_fees.py "Guitars and basses" --price 25 --marketplace "eBay" --marketplace "Sweetwater Gear Exchange"
+python3 compare_fees.py "Guitars and basses" --price 200 --marketplace "eBay" --marketplace "Sweetwater Gear Exchange"
+python3 reshape_fees.py
+```
+
+The $25 scenario counts $2.08 in eBay fees and $1.88 in Sweetwater Gear Exchange fees for a cash payout. At $200, the same comparison yields $13.80 and $15.00. Both examples use the published category and account details in the table. [Compare using your own price and shipping](https://sellersfees.com/compare-selling-fees/?type=guitars)
+
+## Read the amounts with their conditions
+
+The study models U.S. transactions without sales tax, buyer-paid shipping or optional promotions. Monthly subscription prices are recorded outside the fees counted per sale. Some rows exclude an additional fee or include a cash-out fee; see the conditions before ranking results. The figures describe the three scenarios, and the CSV records when the underlying rates were checked.
+
+| Original field | Meaning |
+| --- | --- |
+| Item, Marketplace, Category used | What was sold, the platform and the applied category or account plan |
+| Fees at $25/$100/$200 | Fees counted at the indicated price, in U.S. dollars |
+| Fees % at $25/$100/$200 | Counted fees as a percentage of the sale price |
+| You keep at $25/$100/$200 | Sale price less the counted fees, in U.S. dollars |
+| Monthly plan not included | Monthly plan price outside the modeled sale fees, when applicable |
+| Cash out fee included | Whether the modeled fees include a cash-out deduction |
+| Fees not counted, Notes | Other fee limitations and scenario details |
+| Page with sources, Checked | SellersFees page linking to the marketplace's official rates and the date checked |
+
+Rates were checked November 12–23, 2026. The two CSV files are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit SellersFees, link to the [original study](https://sellersfees.com/seller-fees-study/#data) and identify any changes when reusing the data.
