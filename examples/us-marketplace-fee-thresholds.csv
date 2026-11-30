@@ -1,0 +1,14 @@
+case_id,marketplace,category,seller_scope,item_price_usd,seller_collected_shipping_usd,buyer_sales_tax_usd,fee_base_usd,rate_percent,fixed_fee_usd,modeled_fee_usd,proceeds_before_other_costs_usd,official_fee_source,source_checked_on
+poshmark_just_below_15,Poshmark,Main marketplace clothing,U.S. seller outside Texas,14.99,0.00,0.00,14.99,0,2.95,2.95,12.04,https://support.poshmark.com/s/article/297755057?language=en_US,2026-11-30
+poshmark_at_15,Poshmark,Main marketplace clothing,U.S. seller outside Texas,15.00,0.00,0.00,15.00,20,0.00,3.00,12.00,https://support.poshmark.com/s/article/297755057?language=en_US,2026-11-30
+poshmark_recovery_just_below,Poshmark,Main marketplace clothing,U.S. seller outside Texas,15.04,0.00,0.00,15.04,20,0.00,3.01,12.03,https://support.poshmark.com/s/article/297755057?language=en_US,2026-11-30
+poshmark_recovery,Poshmark,Main marketplace clothing,U.S. seller outside Texas,15.05,0.00,0.00,15.05,20,0.00,3.01,12.04,https://support.poshmark.com/s/article/297755057?language=en_US,2026-11-30
+amazon_at_20,Amazon,Clothing and Accessories,U.S. Professional seller,20.00,0.00,0.00,20.00,10,0.00,2.00,18.00,https://sell.amazon.com/pricing/,2026-11-30
+amazon_just_above_20,Amazon,Clothing and Accessories,U.S. Professional seller,20.01,0.00,0.00,20.01,17,0.00,3.40,16.61,https://sell.amazon.com/pricing/,2026-11-30
+amazon_recovery_just_below,Amazon,Clothing and Accessories,U.S. Professional seller,21.68,0.00,0.00,21.68,17,0.00,3.69,17.99,https://sell.amazon.com/pricing/,2026-11-30
+amazon_recovery,Amazon,Clothing and Accessories,U.S. Professional seller,21.69,0.00,0.00,21.69,17,0.00,3.69,18.00,https://sell.amazon.com/pricing/,2026-11-30
+ebay_just_below_150,eBay,Athletic Shoes,U.S. seller without an eBay Store,149.99,0.00,0.00,149.99,13.6,0.40,20.80,129.19,https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822,2026-11-30
+ebay_at_150,eBay,Athletic Shoes,U.S. seller without an eBay Store,150.00,0.00,0.00,150.00,8,0.00,12.00,138.00,https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822,2026-11-30
+ebay_just_above_150,eBay,Athletic Shoes,U.S. seller without an eBay Store,150.01,0.00,0.00,150.01,8,0.00,12.00,138.01,https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822,2026-11-30
+ebay_145_without_buyer_tax,eBay,Athletic Shoes,U.S. seller without an eBay Store,145.00,0.00,0.00,145.00,13.6,0.40,20.12,124.88,https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822,2026-11-30
+ebay_145_with_buyer_tax,eBay,Athletic Shoes,U.S. seller without an eBay Store,145.00,0.00,5.00,150.00,8,0.00,12.00,133.00,https://www.ebay.com/help/selling/fees-credit-invoices/selling-fees?id=4822,2026-11-30

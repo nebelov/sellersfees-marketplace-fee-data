@@ -11,6 +11,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [compare_fees.py](compare_fees.py) | Print a readable comparison for an item at one of the three prices |
 | [reshape_fees.py](reshape_fees.py) | Rebuild the long CSV from the original |
 | [eBay shipping and profit worksheet](examples/ebay-shipping-profit-worksheet.xlsx) | Editable Excel exercise for comparing shipping charges, eBay fees and profit on a U.S. sale |
+| [U.S. marketplace fee thresholds](examples/us-marketplace-fee-thresholds.md) | Thirteen checked examples for pricing apparel and sneakers around fee thresholds |
 | [Etsy and eBay pricing exercises](examples/us-marketplace-pricing-exercises.csv) | Eight classroom scenarios for shipping charges, label costs and the order volume needed after a discount |
 
 Download the files together. Both scripts use Python 3 and its standard library.
