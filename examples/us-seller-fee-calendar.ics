@@ -1,0 +1,194 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SellersFees//US Seller Fee and Shipping Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:SellersFees U.S. seller fee and shipping dates
+BEGIN:VEVENT
+UID:usps-ground-2026-holiday-send-by@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:USPS Ground Advantage recommended send-by date
+DESCRIPTION:Recommended deadline. Use this date for expected Christmas deli
+ very within the contiguous United States. Work back from it by your normal
+  order handling time and verify the route's delivery estimate.\nSellersFee
+ s reference: https://sellersfees.com/usps-shipping-calculator/
+URL:https://www.usps.com/holiday/holiday-shipping-dates.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:usps-priority-2026-holiday-send-by@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:USPS Priority Mail recommended send-by date
+DESCRIPTION:Recommended deadline. Use this date for expected Christmas deli
+ very within the contiguous United States. Check route and acceptance times
+  before giving a buyer an arrival estimate.\nSellersFees reference: https:
+ //sellersfees.com/usps-shipping-calculator/
+URL:https://www.usps.com/holiday/holiday-shipping-dates.htm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ups-2027-daily-rates@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:UPS starts its 2027 Daily Rates
+DESCRIPTION:Announced change. Reprice a sample of your UPS Ground\, Air and
+  international labels with the new schedule. UPS reports a 5.9% average ne
+ t change in published Daily Rates for Ground\, Air\, international and Air
+  Freight.\nSellersFees reference: https://sellersfees.com/ups-shipping-cal
+ culator/
+URL:https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fedex-2027-package-list-rates@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:FedEx starts its 2027 package list rates
+DESCRIPTION:Announced change. Check your package size and zone in the new t
+ able. Standard list rates for U.S.\, U.S. export and U.S. import services 
+ rise an average of 5.9%.\nSellersFees reference: https://sellersfees.com/f
+ edex-shipping-calculator/
+URL:https://www.fedex.com/en-us/shipping/rate-changes.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-fba-2026-peak-last-day@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Last day of Amazon's U.S. peak FBA rates
+DESCRIPTION:Last day. Close the holiday fulfillment cost period and prepare
+  your 2027 rate estimates by size tier\, weight and item price. FBA is Ful
+ fillment by Amazon.\nSellersFees reference: https://sellersfees.com/amazon
+ -fba-fees/
+URL:https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA
+ 8MSZGW?locale=en-US
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-fba-2027-rates@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Amazon U.S. 2027 FBA rate change
+DESCRIPTION:Announced change. Use the new non-peak rate for each item's U.S
+ . size and price tier. Check whether your under-$10 products in affected c
+ ategories move to the $10–$50 band.\nSellersFees reference: https://sell
+ ersfees.com/amazon-fba-fees/
+URL:https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfi
+ llment-by-amazon-fees-for-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-2026-holiday-returns-apple-last-day@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Amazon holiday returns deadline for Apple-brand products
+DESCRIPTION:Last day. Check returns from Apple-brand products purchased Nov
+ ember 1 through December 31\, 2026. Amazon lists a separate January 15 dea
+ dline for these items.\nSellersFees reference: https://sellersfees.com/ama
+ zon-fee-calculator/
+URL:https://sellercentral.amazon.com/seller-forums/discussions/t/fcc4e6f3-5
+ e86-4b04-be84-82f9bcc2558a?mons_sel_locale=en_US
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:usps-2027-price-change@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:USPS proposed January package pricing and fuel surcharge
+DESCRIPTION:Proposed change. Check the final USPS files and the Postal Regu
+ latory Commission docket before changing January shipping prices. The prop
+ osal adds an 11% fuel surcharge to base postage for Ground Advantage\, Pri
+ ority Mail\, Priority Mail Express and Parcel Select.\nSellersFees referen
+ ce: https://sellersfees.com/usps-shipping-calculator/
+URL:https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23570.htm
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ups-ground-saver-dimensions-fee@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:UPS Ground Saver missing dimensions fee starts
+DESCRIPTION:Announced change. Send length\, width and height with the shipp
+ ing data for each Ground Saver package. UPS posts a fee for packages that 
+ lack the full dimensions.\nSellersFees reference: https://sellersfees.com/
+ ups-shipping-calculator/
+URL:https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fedex-2027-paper-document-fee@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:FedEx adds its Paper Document Fee
+DESCRIPTION:Announced change. For shipments that need trade documents\, use
+  electronic submission where possible. The published fee is $25 per shipme
+ nt when FedEx must manually process a paper trade document before handling
+  the shipment.\nSellersFees reference: https://sellersfees.com/fedex-shipp
+ ing-calculator/
+URL:https://www.fedex.com/en-us/shipping/rate-changes.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-2026-holiday-returns-last-day@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Amazon U.S. extended holiday returns deadline
+DESCRIPTION:Last day. Review eligible purchases from November 1 through Dec
+ ember 31\, 2026 and plan cash for returns. Apple-brand products have the s
+ eparate January 15 deadline.\nSellersFees reference: https://sellersfees.c
+ om/amazon-fee-calculator/
+URL:https://sellercentral.amazon.com/seller-forums/discussions/t/fcc4e6f3-5
+ e86-4b04-be84-82f9bcc2558a?mons_sel_locale=en_US
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-2027-fba-storage-update@sellersfees.com
+DTSTAMP:20261201T044236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Amazon U.S. FBA storage and low-inventory fee updates
+DESCRIPTION:Announced change. Recalculate stock coverage and storage by age
+ . Amazon combines aged inventory and monthly storage charges and updates t
+ he low-inventory fee tests for inventory below 28 days of supply.\nSellers
+ Fees reference: https://sellersfees.com/amazon-fba-fees/
+URL:https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfi
+ llment-by-amazon-fees-for-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
