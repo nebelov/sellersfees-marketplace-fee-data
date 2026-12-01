@@ -2,7 +2,7 @@
 
 Watch the dates that change what you spend on a label or keep from an order. This edition covers **December 2026 through February 1, 2027**. Each entry includes the official date, one thing to check and a link to the seller reference. Checked December 1, 2026.
 
-[Get the public iCalendar file](https://raw.githubusercontent.com/nebelov/sellersfees-marketplace-fee-data/main/examples/us-seller-fee-calendar.ics)
+[Calendar subscription URL](https://cdn.jsdelivr.net/gh/nebelov/sellersfees-marketplace-fee-data@main/examples/us-seller-fee-calendar.ics) · [Download the iCalendar file](https://raw.githubusercontent.com/nebelov/sellersfees-marketplace-fee-data/main/examples/us-seller-fee-calendar.ics)
 
 To subscribe, copy the calendar URL into your calendar application's subscription field. In Google Calendar on a computer that is **Other calendars → From URL**. You can also download the file to import a one-time copy. The events are all-day and leave your time free. [Google Calendar instructions](https://support.google.com/calendar/answer/37100?hl=en)
 
