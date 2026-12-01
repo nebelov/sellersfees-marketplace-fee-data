@@ -1,0 +1,271 @@
+MIT License
+
+Copyright (c) 2026 Pulltrader
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+diff --git a/README.md b/README.md
+index 43cb82e..a371214 100644
+--- a/README.md
++++ b/README.md
+@@ -77,6 +77,10 @@ When eBay has no dated comps, `search_card_sales` and `summarize_card_market` fa
+ | `acquisition_cost` | number | — | Switches output to net profit |
+ | `ebay_fee_percent_override` | number | — | Override the estimated eBay FVF % (flat) |
+ 
++For an eBay order in `compare_selling_costs`, use `shipping_amount` for the buyer's shipping payment and `ebay_shipping_label_cost` for the seller's label. The eBay row shows the payout before the label and the separate amount after it. The summary, comparison and optional profit calculation use the amount after the label when provided.
++
++On an $8 card with $4 buyer-paid shipping and a $5 label, the estimated selling fee is $1.99. The eBay payout is $10.01 and the seller keeps $5.01 after the label, before any acquisition cost.
++
+ **Supported methods:** `ebay`, `pulltrader_marketplace`, `pulltrader_fbp`, `pulltrader_storefront`, `pulltrader_pos`, plus estimated competitor marketplaces `tcgplayer`, `manapool`, `misprint`, `fanatics_collect`, `goldin` (off by default — opt in via `methods`). Competitor figures model **fixed-price / Buy Now seller fees only**.
+ 
+ ## Example prompts
+diff --git a/src/tools/compareSellingCosts.ts b/src/tools/compareSellingCosts.ts
+index 0850a3e..da9dc72 100644
+--- a/src/tools/compareSellingCosts.ts
++++ b/src/tools/compareSellingCosts.ts
+@@ -65,6 +65,13 @@ export const TOOL_DEFINITION = {
+         description:
+           "Shipping amount charged to the buyer. Affects eBay's fee base. See assumptions for how each method treats shipping.",
+       },
++      ebay_shipping_label_cost: {
++        type: "number",
++        minimum: 0,
++        maximum: 100_000,
++        description:
++          "Optional seller-paid shipping label cost in USD for the entire eBay order. Use shipping_amount for the amount charged to the buyer.",
++      },
+       item_category: {
+         type: "string",
+         enum: ["trading_cards"],
+@@ -132,6 +139,15 @@ export interface CompareFailure {
+ }
+ export type CompareOutcome = CompareSuccess | CompareFailure;
+ 
++interface CompareMethodResult extends MethodResult {
++  shipping_label_cost?: number;
++  estimated_payout_after_shipping_label?: number;
++}
++
++function comparisonPayout(method: CompareMethodResult): number {
++  return method.estimated_payout_after_shipping_label ?? method.estimated_payout;
++}
++
+ export interface CompareResult {
+   currency: "USD";
+   sale_price: number;
+@@ -141,7 +157,7 @@ export interface CompareResult {
+   seller_plan: SellerPlan;
+   seller_level?: SellerLevel;
+   baseline_method: SellingMethod;
+-  methods: MethodResult[];
++  methods: CompareMethodResult[];
+   difference_from_baseline: Array<{ method: SellingMethod; amount: number }>;
+   best_for_seller: SellingMethod;
+   assumptions: string[];
+@@ -350,6 +366,20 @@ export function compareSellingCosts(args: unknown, options: ComputeOptions = {})
+     track("methods", methods.join(","), false);
+   }
+ 
++  // --- ebay_shipping_label_cost (optional) ---
++  let ebayShippingLabelCost: number | undefined;
++  if (args.ebay_shipping_label_cost !== undefined) {
++    const cost = asFiniteNumber(args.ebay_shipping_label_cost);
++    if (cost === null || cost < 0 || cost > 100_000) {
++      return { ok: false, error: toolError("INVALID_INPUT", "ebay_shipping_label_cost must be a number between 0 and 100,000.", "ebay_shipping_label_cost") };
++    }
++    if (!methods.includes("ebay")) {
++      return { ok: false, error: toolError("INVALID_INPUT", "ebay_shipping_label_cost requires eBay in methods.", "ebay_shipping_label_cost") };
++    }
++    ebayShippingLabelCost = round2(cost);
++    track("ebay_shipping_label_cost", ebayShippingLabelCost, true);
++  }
++
+   // --- acquisition_cost (optional) ---
+   let acquisitionCost: number | undefined;
+   if (args.acquisition_cost !== undefined) {
+@@ -408,16 +438,30 @@ export function compareSellingCosts(args: unknown, options: ComputeOptions = {})
+     acquisition_cost: acquisitionCost,
+     ebay_fee_percent_override: ebayOverride,
+   };
+-  const methodResults = methods.map((m) => computeMethod(m, computeInput));
++  const methodResults: CompareMethodResult[] = methods.map((method) => {
++    const result = computeMethod(method, computeInput);
++    if (method !== "ebay" || ebayShippingLabelCost === undefined) return result;
++
++    const payoutAfterLabel = round2(result.estimated_payout - ebayShippingLabelCost);
++    return {
++      ...result,
++      shipping_label_cost: ebayShippingLabelCost,
++      estimated_payout_after_shipping_label: payoutAfterLabel,
++      estimated_net_profit: acquisitionCost === undefined ? undefined : round2(payoutAfterLabel - acquisitionCost),
++    };
++  });
+ 
+   // Baseline = eBay when present (the external comparison), else the first method.
+   const baseline = methods.includes("ebay") ? "ebay" : methods[0]!;
+   const baselineResult = methodResults.find((r) => r.method === baseline)!;
+   const diffs = methodResults.map((r) => ({
+     method: r.method,
+-    amount: round2(r.estimated_payout - baselineResult.estimated_payout),
++    amount: round2(comparisonPayout(r) - comparisonPayout(baselineResult)),
+   }));
+-  const bestForSeller = methodResults.reduce((best, r) => (r.estimated_payout > best.estimated_payout ? r : best), methodResults[0]!).method;
++  const bestForSeller = methodResults.reduce(
++    (best, result) => comparisonPayout(result) > comparisonPayout(best) ? result : best,
++    methodResults[0]!,
++  ).method;
+ 
+   const assumptions: string[] = [
+     "All figures are estimates for trading cards in USD.",
+@@ -436,6 +480,11 @@ export function compareSellingCosts(args: unknown, options: ComputeOptions = {})
+     "There are no per-item listing fees on Pulltrader.",
+     "Payout figures exclude income taxes and any seller-specific promotions or credits.",
+   ];
++  if (ebayShippingLabelCost !== undefined) {
++    assumptions.push(
++      "The separate eBay proceeds after shipping, comparison, and conditional profit deduct the seller's label once per order.",
++    );
++  }
+   if (competitorMethodsUsed.length > 0) {
+     assumptions.push(
+       "Competitor marketplaces (TCGplayer, Mana Pool, Misprint, Fanatics Collect, Goldin) use estimated fixed-price / Buy Now seller fees from each platform's published schedule, with representative rates. Auction formats (hammer price, buyer's premium, negotiated consignment) are not modeled. Each competitor estimate excludes the seller's own shipping-label cost.",
+@@ -511,15 +560,16 @@ export function summarizeComparison(r: CompareResult): string {
+   for (const m of r.methods) {
+     const est = m.estimated ? " (estimated)" : "";
+     const profit = m.estimated_net_profit !== undefined ? `, est. profit ${money(m.estimated_net_profit)}` : "";
++    const label = m.shipping_label_cost === undefined ? "" : ` after a ${money(m.shipping_label_cost)} shipping label`;
+     lines.push(
+-      `- ${m.label}: keep ${money(m.estimated_payout)}${est} (fees ${money(m.estimated_total_fees)}, ${m.effective_fee_rate}%)${profit}`,
++      `- ${m.label}: keep ${money(comparisonPayout(m))}${label}${est} (fees ${money(m.estimated_total_fees)}, ${m.effective_fee_rate}%)${profit}`,
+     );
+   }
+ 
+   const best = r.methods.find((m) => m.method === r.best_for_seller)!;
+   const baseline = r.methods.find((m) => m.method === r.baseline_method)!;
+   if (best.method !== baseline.method) {
+-    const diff = round2(best.estimated_payout - baseline.estimated_payout);
++    const diff = round2(comparisonPayout(best) - comparisonPayout(baseline));
+     if (diff > 0) {
+       lines.push(
+         `For these inputs, ${best.label} returns about ${money(diff)} more than ${baseline.label}.`,
+diff --git a/test/compareSellingCosts.test.ts b/test/compareSellingCosts.test.ts
+index 4c91325..c9bf835 100644
+--- a/test/compareSellingCosts.test.ts
++++ b/test/compareSellingCosts.test.ts
+@@ -87,6 +87,68 @@ describe("compare_selling_costs: defaults & shape", () => {
+   });
+ });
+ 
++describe("compare_selling_costs: eBay shipping label", () => {
++  const order = { sale_price: 8, shipping_amount: 4, acquisition_cost: 1 };
++
++  it("keeps the fee base intact and uses proceeds after the label in comparisons and profit", () => {
++    const withoutLabel = ok(order);
++    const withLabel = ok({ ...order, ebay_shipping_label_cost: 5 });
++    const ebay = withLabel.methods.find(({ method }) => method === "ebay")!;
++
++    expect(withoutLabel.best_for_seller).toBe("ebay");
++    expect(withoutLabel.methods[0]).not.toHaveProperty("estimated_payout_after_shipping_label");
++    expect(withLabel.methods.slice(1)).toEqual(withoutLabel.methods.slice(1));
++    expect(ebay).toMatchObject({
++      estimated_total_fees: 1.99,
++      estimated_payout: 10.01,
++      shipping_label_cost: 5,
++      estimated_payout_after_shipping_label: 5.01,
++      estimated_net_profit: 4.01,
++    });
++    expect(withLabel.best_for_seller).toBe("pulltrader_storefront");
++    expect(withLabel.difference_from_baseline).toContainEqual({ method: "pulltrader_storefront", amount: 2.99 });
++    expect(withLabel.inputs_used).toContainEqual({ field: "ebay_shipping_label_cost", value: 5, source: "provided" });
++    expect(summarizeComparison(withLabel)).toContain("keep $5.01 after a $5.00 shipping label");
++    expect(summarizeComparison(withLabel)).toContain("returns about $2.99 more");
++  });
++
++  it("subtracts a label once even when an order contains two cards", () => {
++    const twoCards = { sale_price: 8, shipping_amount: 4, quantity: 2, methods: ["ebay"] };
++    const before = ok(twoCards).methods[0]!;
++    const after = ok({ ...twoCards, ebay_shipping_label_cost: 5 }).methods[0]!;
++    expect(after).toMatchObject({
++      estimated_total_fees: before.estimated_total_fees,
++      estimated_payout: before.estimated_payout,
++      estimated_payout_after_shipping_label: 11.94,
++    });
++  });
++
++  it("accepts an explicit zero and shows negative proceeds when the label costs more than the payout", () => {
++    expect(ok({ ...order, ebay_shipping_label_cost: 0 }).methods[0]).toMatchObject({
++      shipping_label_cost: 0,
++      estimated_payout_after_shipping_label: 10.01,
++    });
++    expect(ok({ ...order, ebay_shipping_label_cost: 11 }).methods[0]).toMatchObject({
++      estimated_payout_after_shipping_label: -0.99,
++      estimated_net_profit: -1.99,
++    });
++  });
++
++  it.each([-1, Infinity, NaN, "5", 100_001])("rejects an invalid eBay shipping label of %s", (cost) => {
++    const result = compareSellingCosts({ ...order, ebay_shipping_label_cost: cost }, { now: NOW });
++    expect(result.ok).toBe(false);
++    if (!result.ok) expect(result.error.code).toBe("INVALID_INPUT");
++  });
++
++  it("requires eBay in the requested methods when an eBay label is given", () => {
++    const result = compareSellingCosts({
++      ...order, methods: ["pulltrader_fbp"], ebay_shipping_label_cost: 5,
++    }, { now: NOW });
++    expect(result.ok).toBe(false);
++    if (!result.ok) expect(result.error.code).toBe("INVALID_INPUT");
++  });
++});
++
+ describe("compare_selling_costs: competitor marketplaces (opt-in)", () => {
+   it("are excluded from the default comparison", () => {
+     const r = ok({ sale_price: 100 });
+diff --git a/test/mcp.contract.test.ts b/test/mcp.contract.test.ts
+index 8c377ce..b1a76cc 100644
+--- a/test/mcp.contract.test.ts
++++ b/test/mcp.contract.test.ts
+@@ -74,6 +74,8 @@ describe("MCP: tools/list", () => {
+     ]);
+     const compare = tools.find((t: any) => t.name === TOOL_NAME);
+     expect(compare.inputSchema.required).toContain("sale_price");
++    expect(compare.inputSchema.properties.ebay_shipping_label_cost).toMatchObject({ type: "number", minimum: 0 });
++    expect(compare.inputSchema.required).not.toContain("ebay_shipping_label_cost");
+     expect(compare.description.toLowerCase()).toContain("do not use");
+     const required = tools.find((t: any) => t.name === "calculate_required_sale_price");
+     expect(required.inputSchema.required).toContain("target_net");
+@@ -99,6 +101,18 @@ describe("MCP: tools/call", () => {
+     expect(result.structuredContent.error.code).toBe("INVALID_INPUT");
+     expect(toolCall?.ok).toBe(false);
+   });
++  it("returns eBay proceeds after the shipping label through tools/call", async () => {
++    const { response } = await call("tools/call", {
++      name: TOOL_NAME,
++      arguments: { sale_price: 8, shipping_amount: 4, ebay_shipping_label_cost: 5, methods: ["ebay"] },
++    });
++    const result = response!.result as any;
++    expect(result.isError).toBeUndefined();
++    expect(result.structuredContent.methods[0]).toMatchObject({
++      estimated_total_fees: 1.99, estimated_payout: 10.01, estimated_payout_after_shipping_label: 5.01,
++    });
++    expect(result.content[0].text).toContain("keep $5.01 after a $5.00 shipping label");
++  });
+   it("dispatches calculate_required_sale_price", async () => {
+     const { response, toolCall } = await call("tools/call", {
+       name: "calculate_required_sale_price",

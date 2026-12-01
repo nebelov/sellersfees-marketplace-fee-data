@@ -11,6 +11,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [compare_fees.py](compare_fees.py) | Print a readable comparison for an item at one of the three prices |
 | [reshape_fees.py](reshape_fees.py) | Rebuild the long CSV from the original |
 | [eBay shipping and profit worksheet](examples/ebay-shipping-profit-worksheet.xlsx) | Editable Excel exercise for comparing shipping charges, eBay fees and profit on a U.S. sale |
+| [eBay proceeds after a shipping label](contributions/pulltrader-ebay-label-cost.md) | A worked order and tested contribution for Pulltrader’s comparison tool. |
 | [U.S. marketplace fee thresholds](examples/us-marketplace-fee-thresholds.md) | Seventeen worked examples for pricing apparel, sneakers and trading cards around fee thresholds |
 | [Etsy and eBay pricing exercises](examples/us-marketplace-pricing-exercises.csv) | Eight classroom scenarios for shipping charges, label costs and the order volume needed after a discount |
 | [January 2027 Amazon fulfillment fees](examples/us-amazon-fba-january-2027.csv) | Four U.S. products compared across three rate periods, with the change for 100 units |
