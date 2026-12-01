@@ -30,6 +30,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Discogs shipping charges and Media Mail postage](examples/us-discogs-media-mail-postage.md) | Nine U.S. examples show how the 9% marketplace fee changes the shipping amount available for postage. |
 | [Private RV listings and consignment](examples/us-rv-private-sale-consignment.md) | Six U.S. cases use published listing and consignment fees to show the private-sale price that matches a consignment payout. |
 | [U.S. import quotes per saleable unit](examples/us-import-quote-saleable-unit-cost.md) | Two air quotes with six quantity scenarios show the difference between the import subtotal and the cost at the warehouse. |
+| [Clothing sale fees at $25 and $200](examples/us-clothing-seller-fees-chart.md) | A chart and 16 source rows compare the fee share across eight U.S. marketplaces. |
 | [UPS Ground Daily Rates from December 21, 2026](examples/us-ups-ground-daily-december-21-2026.md) | Twenty-four U.S. package examples compare transportation and the residential surcharge before and after the change. |
 | [USPS Heavy Printed Matter weight rounding](examples/us-usps-hpm-weight-rounding.md) | Twelve commercial nonpresorted examples apply the half-pound and full-pound postage steps for qualifying parcels. |
 | [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |

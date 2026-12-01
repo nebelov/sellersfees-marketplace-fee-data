@@ -1,0 +1,17 @@
+marketplace,category_or_plan,price_usd,fees_counted_usd,fee_percent_of_price,remainder_after_counted_fees_usd,rates_checked,source_url
+Depop,Seller-arranged shipping,25,1.28,5.12,23.72,2026-11-23,https://sellersfees.com/depop-fee-calculator/
+Depop,Seller-arranged shipping,200,7.05,3.52,192.95,2026-11-23,https://sellersfees.com/depop-fee-calculator/
+Facebook Marketplace,"US shipped Marketplace checkout, one item",25,2.5,10.00,22.5,2026-11-23,https://sellersfees.com/facebook-marketplace-fee-calculator/
+Facebook Marketplace,"US shipped Marketplace checkout, one item",200,20,10.00,180,2026-11-23,https://sellersfees.com/facebook-marketplace-fee-calculator/
+Mercari,Current US listings,25,2.5,10.00,22.5,2026-11-23,https://sellersfees.com/mercari-fee-calculator/
+Mercari,Current US listings,200,20,10.00,180,2026-11-23,https://sellersfees.com/mercari-fee-calculator/
+Curtsy,Native Curtsy listing,25,2.98,11.92,22.02,2026-11-23,https://sellersfees.com/curtsy-fee-calculator/
+Curtsy,Native Curtsy listing,200,16.8,8.40,183.2,2026-11-23,https://sellersfees.com/curtsy-fee-calculator/
+Whatnot,Most categories,25,3.03,12.12,21.97,2026-11-23,https://sellersfees.com/whatnot-fee-calculator/
+Whatnot,Most categories,200,22.1,11.05,177.9,2026-11-23,https://sellersfees.com/whatnot-fee-calculator/
+Grailed,Your own label,25,3.35,13.40,21.65,2026-11-23,https://sellersfees.com/grailed-fee-calculator/
+Grailed,Your own label,200,25.47,12.73,174.53,2026-11-23,https://sellersfees.com/grailed-fee-calculator/
+eBay,No Store | Most categories,25,3.8,15.20,21.2,2026-11-23,https://sellersfees.com/ebay-fee-calculator/
+eBay,No Store | Most categories,200,27.6,13.80,172.4,2026-11-23,https://sellersfees.com/ebay-fee-calculator/
+Poshmark,,25,5,20.00,20,2026-11-23,https://sellersfees.com/poshmark-fee-calculator/
+Poshmark,,200,40,20.00,160,2026-11-23,https://sellersfees.com/poshmark-fee-calculator/
