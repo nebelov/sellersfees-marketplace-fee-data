@@ -17,6 +17,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Etsy vs Shopify Basic at 18 and 19 monthly orders](examples/us-etsy-shopify-monthly-break-even.md) | A practice calculation comparing listing fees, card fees and the monthly Basic subscription |
 | [CollX bank withdrawal scenarios](examples/us-collx-bank-withdrawal-examples.csv) | Five examples of the $10 minimum and $2 transfer fee, with the [CollX selling fee calculator](https://sellersfees.com/collx-fee-calculator/) for the balance before withdrawal |
 | [eBay partial-refund scenarios](examples/us-ebay-partial-refunds.csv) | Seven cases separating the original eBay fee, fee credit and retained fee, with the official seller rules |
+| [Faire payout timing examples](examples/us-faire-payout-examples.csv) | Nine $100 examples of marketplace and eligible Faire Direct payouts. Use the [Faire fee calculator](https://sellersfees.com/faire-fee-calculator/) for a different order amount. |
 
 Download the files together. Both scripts use Python 3 and its standard library.
 
