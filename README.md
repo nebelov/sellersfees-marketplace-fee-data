@@ -27,6 +27,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Amazon Individual vs Shopify Basic selling fee exercise](examples/us-amazon-shopify-selling-fees-exercise.md) | Six U.S. cases compare monthly platform fees at $20, $30 and $50 checkouts. |
 | [Whatnot U.S. tier and checkout fees](examples/us-whatnot-tier-and-checkout-fees.md) | Sixteen $100-item examples show how the category, sales tier and checkout amount affect fees. |
 | [Helcim and Stripe checkout, keyed cards and invoices](examples/us-helcim-stripe-online-keyed-invoice.md) | Fifteen examples show the Helcim interchange and network cost that matches Stripe for each U.S. payment route. |
+| [Discogs shipping charges and Media Mail postage](examples/us-discogs-media-mail-postage.md) | Nine U.S. examples show how the 9% marketplace fee changes the shipping amount available for postage. |
 | [UPS Ground Daily Rates from December 21, 2026](examples/us-ups-ground-daily-december-21-2026.md) | Twenty-four U.S. package examples compare transportation and the residential surcharge before and after the change. |
 | [USPS Heavy Printed Matter weight rounding](examples/us-usps-hpm-weight-rounding.md) | Twelve commercial nonpresorted examples apply the half-pound and full-pound postage steps for qualifying parcels. |
 | [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |
