@@ -1,0 +1,8 @@
+case_id,order_ref,entry_no,days_after_sale,activity,ebay_balance_delta_usd,external_cash_delta_usd
+eligible_ebay_refund,sample-a,1,0,sale,100.00,0.00
+eligible_ebay_refund,sample-a,2,0,original_selling_fee,-14.00,0.00
+eligible_ebay_refund,sample-a,3,7,refund_on_ebay,-25.00,0.00
+eligible_ebay_refund,sample-a,4,7,fee_credit,3.40,0.00
+outside_ebay_refund,sample-b,1,0,sale,100.00,0.00
+outside_ebay_refund,sample-b,2,0,original_selling_fee,-14.00,0.00
+outside_ebay_refund,sample-b,3,7,refund_outside_ebay,0.00,-25.00
