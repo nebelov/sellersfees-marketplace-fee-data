@@ -1,0 +1,7 @@
+quote,units_purchased,units_saleable,customs_value_usd,assumed_duty_pct,duty_usd,formal_merchandise_processing_fee_usd,international_freight_and_insurance_usd,broker_usd,import_subtotal_usd,post_entry_handling_and_delivery_usd,total_to_warehouse_usd,cost_per_saleable_unit_usd
+A,100,100,4000.00,5.00,200.00,34.58,330.00,140.00,4704.58,145.00,4849.58,48.50
+A,100,98,4000.00,5.00,200.00,34.58,330.00,140.00,4704.58,145.00,4849.58,49.49
+A,100,95,4000.00,5.00,200.00,34.58,330.00,140.00,4704.58,145.00,4849.58,51.05
+B,100,100,4000.00,5.00,200.00,34.58,410.00,95.00,4739.58,70.00,4809.58,48.10
+B,100,98,4000.00,5.00,200.00,34.58,410.00,95.00,4739.58,70.00,4809.58,49.08
+B,100,95,4000.00,5.00,200.00,34.58,410.00,95.00,4739.58,70.00,4809.58,50.63
