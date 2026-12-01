@@ -1,0 +1,10 @@
+scenario,channel,country,currency,price_or_offer,shipping_paid_by_buyer,buyer_sales_tax,platform_fee,seller_paid_label,seller_receives,rates_checked,fee_source
+kiosk-85,ecoATM,US,USD,85.00,0.00,0.00,0.00,0.00,85.00,2026-12-01,https://blog.ecoatm.com/cell-phone-recycling-at-ecoatm/
+mercari-100-label-5,Mercari,US,USD,100.00,0.00,0.00,10.00,5.00,85.00,2026-12-01,https://www.mercari.com/us/help_center/article/169/
+ebay-100-label-5,eBay,US,USD,100.00,0.00,0.00,14.00,5.00,81.00,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
+ebay-one-cent-short-of-85,eBay,US,USD,104.62,0.00,0.00,14.63,5.00,84.99,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
+ebay-exactly-85,eBay,US,USD,104.63,0.00,0.00,14.63,5.00,85.00,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
+kiosk-170,ecoATM,US,USD,170.00,0.00,0.00,0.00,0.00,170.00,2026-12-01,https://blog.ecoatm.com/cell-phone-recycling-at-ecoatm/
+ebay-one-cent-short-of-170,eBay,US,USD,203.00,0.00,0.00,28.01,5.00,169.99,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
+ebay-exactly-170,eBay,US,USD,203.01,0.00,0.00,28.01,5.00,170.00,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
+ebay-500-before-postage,eBay,US,USD,500.00,0.00,0.00,68.40,0.00,431.60,2026-12-01,https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822#section2
