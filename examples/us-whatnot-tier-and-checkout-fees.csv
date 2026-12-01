@@ -1,0 +1,17 @@
+market,category,tier,item_price_usd,buyer_shipping_usd,buyer_tax_usd,buyer_checkout_usd,commission_percent,commission_usd,payment_processing_usd,combined_fees_usd
+US,Fashion,Standard,100.00,0.00,0.00,100.00,8.00,8.00,3.20,11.20
+US,Fashion,Tier 1,100.00,0.00,0.00,100.00,7.00,7.00,3.20,10.20
+US,Fashion,Standard,100.00,11.00,9.00,120.00,8.00,8.00,3.78,11.78
+US,Fashion,Tier 1,100.00,11.00,9.00,120.00,7.00,7.00,3.78,10.78
+US,Sports,Standard,100.00,0.00,0.00,100.00,8.00,8.00,3.20,11.20
+US,Sports,Tier 1,100.00,0.00,0.00,100.00,7.75,7.75,3.20,10.95
+US,Sports,Standard,100.00,11.00,9.00,120.00,8.00,8.00,3.78,11.78
+US,Sports,Tier 1,100.00,11.00,9.00,120.00,7.75,7.75,3.78,11.53
+US,Other Collectibles,Standard,100.00,0.00,0.00,100.00,8.00,8.00,3.20,11.20
+US,Other Collectibles,Tier 1,100.00,0.00,0.00,100.00,7.25,7.25,3.20,10.45
+US,Other Collectibles,Standard,100.00,11.00,9.00,120.00,8.00,8.00,3.78,11.78
+US,Other Collectibles,Tier 1,100.00,11.00,9.00,120.00,7.25,7.25,3.78,11.03
+US,Coins,Standard,100.00,0.00,0.00,100.00,4.00,4.00,3.20,7.20
+US,Coins,Tier 1,100.00,0.00,0.00,100.00,3.90,3.90,3.20,7.10
+US,Coins,Standard,100.00,11.00,9.00,120.00,4.00,4.00,3.78,7.78
+US,Coins,Tier 1,100.00,11.00,9.00,120.00,3.90,3.90,3.78,7.68

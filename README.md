@@ -23,6 +23,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [HiBid auction bid-fee budget](examples/us-hibid-unique-bid-fee-budget.md) | An editable Excel example applies HiBid’s $150 cap to each auction and shows how different mixes affect the annual fee. |
 | [Designer handbag buyout thresholds](examples/us-designer-handbag-buyout-thresholds.md) | Seven cash-offer targets for FASHIONPHILE consignment and new U.S. Vestiaire Collective listings, with a markdown example. |
 | [Phone trade-in vs. marketplace sale](examples/us-phone-trade-in-vs-marketplace.md) | Nine US examples show the eBay or Mercari sale price that matches a kiosk offer after fees and postage. |
+| [Whatnot U.S. tier and checkout fees](examples/us-whatnot-tier-and-checkout-fees.md) | Sixteen $100-item examples show how the category, sales tier and checkout amount affect fees. |
 | [Helcim and Stripe checkout, keyed cards and invoices](examples/us-helcim-stripe-online-keyed-invoice.md) | Fifteen examples show the Helcim interchange and network cost that matches Stripe for each U.S. payment route. |
 | [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |
 | [U.S. seller fee and shipping calendar](examples/us-seller-fee-calendar.md) | Twelve dates with official sources and an iCalendar file that sellers can add to their calendars. |
