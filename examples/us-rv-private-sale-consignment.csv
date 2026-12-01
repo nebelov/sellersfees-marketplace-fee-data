@@ -1,0 +1,7 @@
+rv_type,consignment_sale_price_usd,ppl_minimum_commission_usd,ppl_commission_rate_pct,ppl_commission_usd,ppl_net_usd,rvusa_listing_fee_usd,rvusa_same_payout_price_usd,rvtrader_advertised_start_usd,rvtrader_example_same_payout_price_usd
+motorhome,10000.00,1475.00,10.00,1475.00,8525.00,59.95,8584.95,89.99,8614.99
+motorhome,30000.00,1475.00,10.00,3000.00,27000.00,59.95,27059.95,89.99,27089.99
+motorhome,50000.00,1475.00,10.00,5000.00,45000.00,59.95,45059.95,89.99,45089.99
+travel trailer or fifth wheel,10000.00,975.00,10.00,1000.00,9000.00,59.95,9059.95,89.99,9089.99
+travel trailer or fifth wheel,30000.00,975.00,10.00,3000.00,27000.00,59.95,27059.95,89.99,27089.99
+travel trailer or fifth wheel,50000.00,975.00,10.00,5000.00,45000.00,59.95,45059.95,89.99,45089.99
