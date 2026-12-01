@@ -26,6 +26,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Amazon Individual vs Shopify Basic selling fee exercise](examples/us-amazon-shopify-selling-fees-exercise.md) | Six U.S. cases compare monthly platform fees at $20, $30 and $50 checkouts. |
 | [Whatnot U.S. tier and checkout fees](examples/us-whatnot-tier-and-checkout-fees.md) | Sixteen $100-item examples show how the category, sales tier and checkout amount affect fees. |
 | [Helcim and Stripe checkout, keyed cards and invoices](examples/us-helcim-stripe-online-keyed-invoice.md) | Fifteen examples show the Helcim interchange and network cost that matches Stripe for each U.S. payment route. |
+| [USPS Heavy Printed Matter weight rounding](examples/us-usps-hpm-weight-rounding.md) | Twelve commercial nonpresorted examples apply the half-pound and full-pound postage steps for qualifying parcels. |
 | [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |
 | [U.S. seller fee and shipping calendar](examples/us-seller-fee-calendar.md) | Twelve dates with official sources and an iCalendar file that sellers can add to their calendars. |
 | [Faire payout timing examples](examples/us-faire-payout-examples.csv) | Nine $100 examples of marketplace and eligible Faire Direct payouts. Use the [Faire fee calculator](https://sellersfees.com/faire-fee-calculator/) for a different order amount. |

@@ -1,0 +1,13 @@
+actual_weight_lb,postage_weight_lb,usps_service,rate_type,published_postage_usd,price_list_effective,price_source
+1.00,1.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,3.92,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+1.01,1.5,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,4.01,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+4.325,4.5,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.05,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+4.50,4.5,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.05,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+4.51,5.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.24,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+5.00,5.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.24,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+5.01,6.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.61,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+6.00,6.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,5.61,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+6.01,7.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,6.00,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+6.25,7.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,6.00,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+14.01,15.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,9.03,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
+15.00,15.0,USPS Marketing Mail Heavy Printed Matter,commercial nonpresorted,9.03,2026-10-04,https://pe.usps.com/text/dmm300/Notice123.htm
