@@ -22,6 +22,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [GreatCollections auction settlement exercise](examples/us-greatcollections-auction-settlement.md) | Four examples separate the hammer price, seller’s fee and first listing fee; the buyer’s fee is shown separately. |
 | [HiBid auction bid-fee budget](examples/us-hibid-unique-bid-fee-budget.md) | An editable Excel example applies HiBid’s $150 cap to each auction and shows how different mixes affect the annual fee. |
 | [Designer handbag buyout thresholds](examples/us-designer-handbag-buyout-thresholds.md) | Seven cash-offer targets for FASHIONPHILE consignment and new U.S. Vestiaire Collective listings, with a markdown example. |
+| [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |
 | [Faire payout timing examples](examples/us-faire-payout-examples.csv) | Nine $100 examples of marketplace and eligible Faire Direct payouts. Use the [Faire fee calculator](https://sellersfees.com/faire-fee-calculator/) for a different order amount. |
 
 Download the files together. Both scripts use Python 3 and its standard library.
