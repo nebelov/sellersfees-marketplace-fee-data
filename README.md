@@ -27,6 +27,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Amazon Individual vs Shopify Basic selling fee exercise](examples/us-amazon-shopify-selling-fees-exercise.md) | Six U.S. cases compare monthly platform fees at $20, $30 and $50 checkouts. |
 | [Whatnot U.S. tier and checkout fees](examples/us-whatnot-tier-and-checkout-fees.md) | Sixteen $100-item examples show how the category, sales tier and checkout amount affect fees. |
 | [Helcim and Stripe checkout, keyed cards and invoices](examples/us-helcim-stripe-online-keyed-invoice.md) | Fifteen examples show the Helcim interchange and network cost that matches Stripe for each U.S. payment route. |
+| [Payoneer annual fee in a rolling 12-month period](examples/us-payoneer-annual-fees.md) | Eight examples and 33 dated receipts show the $6,000 threshold, the first-year paid-plan exception, and the separate first-card fee. |
 | [Discogs shipping charges and Media Mail postage](examples/us-discogs-media-mail-postage.md) | Nine U.S. examples show how the 9% marketplace fee changes the shipping amount available for postage. |
 | [Private RV listings and consignment](examples/us-rv-private-sale-consignment.md) | Six U.S. cases use published listing and consignment fees to show the private-sale price that matches a consignment payout. |
 | [U.S. import quotes per saleable unit](examples/us-import-quote-saleable-unit-cost.md) | Two air quotes with six quantity scenarios show the difference between the import subtotal and the cost at the warehouse. |
