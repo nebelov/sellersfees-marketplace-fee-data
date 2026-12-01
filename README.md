@@ -15,6 +15,8 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [Etsy and eBay pricing exercises](examples/us-marketplace-pricing-exercises.csv) | Eight classroom scenarios for shipping charges, label costs and the order volume needed after a discount |
 | [January 2027 Amazon fulfillment fees](examples/us-amazon-fba-january-2027.csv) | Four U.S. products compared across three rate periods, with the change for 100 units |
 | [Etsy vs Shopify Basic at 18 and 19 monthly orders](examples/us-etsy-shopify-monthly-break-even.md) | A practice calculation comparing listing fees, card fees and the monthly Basic subscription |
+| [CollX bank withdrawal scenarios](examples/us-collx-bank-withdrawal-examples.csv) | Five examples of the $10 minimum and $2 transfer fee, with the [CollX selling fee calculator](https://sellersfees.com/collx-fee-calculator/) for the balance before withdrawal |
+| [eBay partial-refund scenarios](examples/us-ebay-partial-refunds.csv) | Seven cases separating the original eBay fee, fee credit and retained fee, with the official seller rules |
 
 Download the files together. Both scripts use Python 3 and its standard library.
 
