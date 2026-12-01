@@ -1,0 +1,7 @@
+market,buyer_pay_before_tax_usd,orders_each_store,amazon_individual_fee_per_order_usd,shopify_basic_card_fee_per_order_usd,shopify_basic_monthly_fee_usd,amazon_individual_monthly_total_usd,shopify_basic_monthly_total_usd
+US,20.00,12,3.99,0.88,39.00,47.88,49.56
+US,20.00,13,3.99,0.88,39.00,51.87,50.44
+US,30.00,9,5.49,1.17,39.00,49.41,49.53
+US,30.00,10,5.49,1.17,39.00,54.90,50.70
+US,50.00,5,8.49,1.75,39.00,42.45,47.75
+US,50.00,6,8.49,1.75,39.00,50.94,49.50
