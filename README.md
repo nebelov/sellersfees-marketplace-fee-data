@@ -34,6 +34,7 @@ This November 2026 snapshot covers published selling fees for 37 item types acro
 | [UPS Ground Daily Rates from December 21, 2026](examples/us-ups-ground-daily-december-21-2026.md) | Twenty-four U.S. package examples compare transportation and the residential surcharge before and after the change. |
 | [USPS Heavy Printed Matter weight rounding](examples/us-usps-hpm-weight-rounding.md) | Twelve commercial nonpresorted examples apply the half-pound and full-pound postage steps for qualifying parcels. |
 | [USPS Ground Advantage postage across the holidays and January 17](examples/usps-ground-advantage-january-2027.md) | Forty published commercial parcel comparisons using the July, holiday and proposed January price files. |
+| [January 2027 Media Mail vs. Ground Advantage retail postage](examples/usps-media-vs-ground-retail-january-2027.md) | 560 comparisons of the October final and January proposed price files by pound and zone. |
 | [U.S. seller fee and shipping calendar](examples/us-seller-fee-calendar.md) | Twelve dates with official sources and an iCalendar file that sellers can add to their calendars. |
 | [Faire payout timing examples](examples/us-faire-payout-examples.csv) | Nine $100 examples of marketplace and eligible Faire Direct payouts. Use the [Faire fee calculator](https://sellersfees.com/faire-fee-calculator/) for a different order amount. |
 
