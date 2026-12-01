@@ -1,0 +1,25 @@
+service,schedule,billable_weight_lb,zone,currency,base_through_2026_12_20,base_preview_from_2026_12_21,residential_through_2026_12_20,residential_from_2026_12_21,home_subtotal_through_2026_12_20,home_subtotal_preview_from_2026_12_21,home_subtotal_increase,home_subtotal_increase_percent,scope
+UPS Ground,U.S. 48 Daily Rates,1,2,USD,11.99,12.70,6.50,7.10,18.49,19.80,1.31,7.08,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,1,5,USD,14.10,14.97,6.50,7.10,20.60,22.07,1.47,7.14,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,1,8,USD,15.03,15.95,6.50,7.10,21.53,23.05,1.52,7.06,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,2,2,USD,12.85,13.64,6.50,7.10,19.35,20.74,1.39,7.18,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,2,5,USD,15.79,16.76,6.50,7.10,22.29,23.86,1.57,7.04,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,2,8,USD,17.40,18.47,6.50,7.10,23.90,25.57,1.67,6.99,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,3,2,USD,13.38,14.20,6.50,7.10,19.88,21.30,1.42,7.14,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,3,5,USD,16.93,17.97,6.50,7.10,23.43,25.07,1.64,7.00,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,3,8,USD,19.14,20.31,6.50,7.10,25.64,27.41,1.77,6.90,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,5,2,USD,14.19,15.06,6.50,7.10,20.69,22.16,1.47,7.10,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,5,5,USD,18.65,19.79,6.50,7.10,25.15,26.89,1.74,6.92,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,5,8,USD,21.72,23.05,6.50,7.10,28.22,30.15,1.93,6.84,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,10,2,USD,15.91,16.85,6.50,7.10,22.41,23.95,1.54,6.87,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,10,5,USD,20.46,21.67,6.50,7.10,26.96,28.77,1.81,6.71,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,10,8,USD,26.29,27.85,6.50,7.10,32.79,34.95,2.16,6.59,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,15,2,USD,17.96,19.02,6.50,7.10,24.46,26.12,1.66,6.79,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,15,5,USD,22.68,24.02,6.50,7.10,29.18,31.12,1.94,6.65,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,15,8,USD,35.25,37.33,6.50,7.10,41.75,44.43,2.68,6.42,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,20,2,USD,19.20,20.34,6.50,7.10,25.70,27.44,1.74,6.77,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,20,5,USD,26.97,28.57,6.50,7.10,33.47,35.67,2.20,6.57,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,20,8,USD,43.33,45.89,6.50,7.10,49.83,52.99,3.16,6.34,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,30,2,USD,23.20,24.57,6.50,7.10,29.70,31.67,1.97,6.63,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,30,5,USD,35.95,38.08,6.50,7.10,42.45,45.18,2.73,6.43,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
+UPS Ground,U.S. 48 Daily Rates,30,8,USD,62.08,65.75,6.50,7.10,68.58,72.85,4.27,6.23,One ordinary residential package; transportation and residential surcharge only; fuel and other charges excluded
