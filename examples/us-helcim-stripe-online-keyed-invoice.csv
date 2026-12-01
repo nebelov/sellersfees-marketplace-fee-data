@@ -1,0 +1,16 @@
+case,country,currency,helcim_average_monthly_card_volume,payment_route,amount,stripe_card_fee,stripe_manual_entry_fee,stripe_invoice_fee,stripe_total,helcim_margin,helcim_card_cost_at_equality,helcim_card_cost_pct_at_equality,rates_checked
+25000-20-checkout,US,USD,25000,checkout,20.00,0.88,0.00,0.00,0.88,0.35,0.53,2.650,2026-12-01
+25000-20-manual-keyed,US,USD,25000,manual-keyed,20.00,0.88,0.10,0.00,0.98,0.35,0.63,3.150,2026-12-01
+25000-20-invoice-starter,US,USD,25000,invoice-starter,20.00,0.88,0.00,0.08,0.96,0.35,0.61,3.050,2026-12-01
+25000-50-checkout,US,USD,25000,checkout,50.00,1.75,0.00,0.00,1.75,0.50,1.25,2.500,2026-12-01
+25000-50-manual-keyed,US,USD,25000,manual-keyed,50.00,1.75,0.25,0.00,2.00,0.50,1.50,3.000,2026-12-01
+25000-50-invoice-starter,US,USD,25000,invoice-starter,50.00,1.75,0.00,0.20,1.95,0.50,1.45,2.900,2026-12-01
+25000-100-checkout,US,USD,25000,checkout,100.00,3.20,0.00,0.00,3.20,0.75,2.45,2.450,2026-12-01
+25000-100-manual-keyed,US,USD,25000,manual-keyed,100.00,3.20,0.50,0.00,3.70,0.75,2.95,2.950,2026-12-01
+25000-100-invoice-starter,US,USD,25000,invoice-starter,100.00,3.20,0.00,0.40,3.60,0.75,2.85,2.850,2026-12-01
+25000-200-checkout,US,USD,25000,checkout,200.00,6.10,0.00,0.00,6.10,1.25,4.85,2.425,2026-12-01
+25000-200-manual-keyed,US,USD,25000,manual-keyed,200.00,6.10,1.00,0.00,7.10,1.25,5.85,2.925,2026-12-01
+25000-200-invoice-starter,US,USD,25000,invoice-starter,200.00,6.10,0.00,0.80,6.90,1.25,5.65,2.825,2026-12-01
+75000-100-checkout,US,USD,75000,checkout,100.00,3.20,0.00,0.00,3.20,0.65,2.55,2.550,2026-12-01
+75000-100-manual-keyed,US,USD,75000,manual-keyed,100.00,3.20,0.50,0.00,3.70,0.65,3.05,3.050,2026-12-01
+75000-100-invoice-starter,US,USD,75000,invoice-starter,100.00,3.20,0.00,0.40,3.60,0.65,2.95,2.950,2026-12-01
