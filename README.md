@@ -1,12 +1,12 @@
 # U.S. marketplace selling fees dataset
 
-This November 2026 snapshot covers published selling fees for 37 item types across 33 U.S. online marketplaces. It models what each seller pays and keeps on a $25, $100 or $200 sale. The source table has 308 marketplace and item scenarios. Amazon plans and Poshmark Home appear as separate display names where a plan or category changes the comparison. [Original SellersFees study and methodology](https://sellersfees.com/seller-fees-study/)
+This snapshot, with rates checked through December 7, 2026, covers published selling fees for 37 item types across 33 U.S. online marketplaces. It models what each seller pays and keeps on a $25, $100 or $200 sale. The source table has 308 marketplace and item scenarios. Amazon plans and Poshmark Home appear as separate display names where a plan or category changes the comparison. [Original SellersFees study and methodology](https://sellersfees.com/seller-fees-study/)
 
 ## Download and run
 
 | File | Use |
 | --- | --- |
-| [seller-fees-study.csv](seller-fees-study.csv) | Original data, one row per item, marketplace and category or plan |
+| [seller-fees-study.csv](seller-fees-study.csv) | Copy of the [study CSV](https://sellersfees.com/data/csv/seller-fees-study.csv), one row per item, marketplace and category or plan |
 | [seller-fees-study-long.csv](seller-fees-study-long.csv) | Same values in 924 rows, one per modeled price |
 | [compare_fees.py](compare_fees.py) | Print a readable comparison for an item at one of the three prices |
 | [reshape_fees.py](reshape_fees.py) | Rebuild the long CSV from the original |
@@ -56,7 +56,7 @@ The [four U.S. rate examples](examples/us-amazon-fba-january-2027.csv) compare t
 
 ## Read the amounts with their conditions
 
-The study models U.S. transactions without sales tax, buyer-paid shipping or optional promotions. Monthly subscription prices are recorded outside the fees counted per sale. Some rows exclude an additional fee or include a cash-out fee; see the conditions before ranking results. The figures describe the three scenarios, and the CSV records when the underlying rates were checked.
+The study models U.S. transactions without sales tax, buyer-paid shipping or optional promotions. Monthly subscription prices are recorded outside the fees counted per sale. Etsy’s Offsite Ads label identifies the shop option. The modeled totals leave optional ads off. Some rows exclude an additional fee or include a cash-out fee; see the conditions before ranking results. The figures describe the three scenarios, and the CSV records when the underlying rates were checked.
 
 | Original field | Meaning |
 | --- | --- |
@@ -69,4 +69,4 @@ The study models U.S. transactions without sales tax, buyer-paid shipping or opt
 | Fees not counted, Notes | Other fee limitations and scenario details |
 | Page with sources, Checked | SellersFees page linking to the marketplace's official rates and the date checked |
 
-Rates were checked November 12–23, 2026. The two CSV files are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit SellersFees, link to the [original study](https://sellersfees.com/seller-fees-study/#data) and identify any changes when reusing the data.
+Rates were checked from November 12 through December 7, 2026. The two CSV files are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit SellersFees, link to the [original study](https://sellersfees.com/seller-fees-study/#data) and identify any changes when reusing the data.
