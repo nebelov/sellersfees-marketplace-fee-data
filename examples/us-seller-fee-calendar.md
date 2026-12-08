@@ -1,6 +1,6 @@
 # U.S. seller fee and shipping calendar
 
-Watch the dates that change what you spend on a label or keep from an order. This edition covers **December 2026 through February 1, 2027**. Each entry includes the official date, one thing to check and a link to the seller reference. Checked December 1, 2026.
+Watch the dates that change what you spend on a label or keep from an order. This edition covers **December 2026 through February 1, 2027**. Each entry includes the official date, one thing to check and a link to the seller reference. Edition dated December 8, 2026.
 
 [Calendar subscription URL](https://cdn.jsdelivr.net/gh/nebelov/sellersfees-marketplace-fee-data@main/examples/us-seller-fee-calendar.ics) · [Download the iCalendar file](https://raw.githubusercontent.com/nebelov/sellersfees-marketplace-fee-data/main/examples/us-seller-fee-calendar.ics)
 
@@ -8,7 +8,7 @@ To subscribe, copy the calendar URL into your calendar application's subscriptio
 
 | Date | What changes | What to check |
 | --- | --- | --- |
-| Dec 16, 2026 | [USPS Ground Advantage recommended send-by date](https://www.usps.com/holiday/holiday-shipping-dates.htm) | Use this date for expected Christmas delivery within the contiguous United States. Work back from it by your normal order handling time and verify the route's delivery estimate. [SellersFees reference](https://sellersfees.com/usps-shipping-calculator/) |
+| Dec 17, 2026 | [USPS Ground Advantage recommended send-by date](https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends-2026-holiday-mailing-shipping-dates.htm) | Use this date for expected Christmas delivery within the contiguous 48 states. Work back from it by your normal order handling time and verify the route's delivery estimate. [SellersFees reference](https://sellersfees.com/usps-shipping-calculator/) |
 | Dec 18, 2026 | [USPS Priority Mail recommended send-by date](https://www.usps.com/holiday/holiday-shipping-dates.htm) | Use this date for expected Christmas delivery within the contiguous United States. Check route and acceptance times before giving a buyer an arrival estimate. [SellersFees reference](https://sellersfees.com/usps-shipping-calculator/) |
 | Dec 21, 2026 | [UPS starts its 2027 Daily Rates](https://www.ups.com/us/en/support/shipping-support/shipping-costs-rates) | Reprice a sample of your UPS Ground, Air and international labels with the new schedule. UPS reports a 5.9% average net change in published Daily Rates for Ground, Air, international and Air Freight. [SellersFees reference](https://sellersfees.com/ups-shipping-calculator/) |
 | Jan 4, 2027 | [FedEx starts its 2027 package list rates](https://www.fedex.com/en-us/shipping/rate-changes.html) | Check your package size and zone in the new table. Standard list rates for U.S., U.S. export and U.S. import services rise an average of 5.9%. [SellersFees reference](https://sellersfees.com/fedex-shipping-calculator/) |
